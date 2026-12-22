@@ -1,1 +1,768 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Thi Điều Dưỡng CK1</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .fade-in { animation: fadeIn 0.2s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+    .opt-card { transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease; }
+    .opt-card:active:not(:disabled) { transform: scale(0.995); }
+    pre { tab-size: 2; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen antialiased">
 
+  <!-- Top Header -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <button id="brandBtn" class="flex items-center gap-2.5 text-left group">
+        <div class="w-8 h-8 rounded-lg bg-teal-600 text-white flex items-center justify-center font-bold text-sm shadow-sm group-hover:bg-teal-700 transition">ĐD</div>
+        <div class="leading-tight">
+          <div class="font-semibold text-slate-900 text-sm sm:text-base">Ôn Thi Điều Dưỡng</div>
+          <div class="text-[11px] text-slate-500 hidden sm:block">onthi-dieuduong-ck1.github.io</div>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-2">
+        <button id="viewJsonBtn" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 transition">
+          <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          <span class="hidden sm:inline">Cấu trúc</span> decks.json
+        </button>
+        <button id="resetProgressBtn" class="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg border border-slate-200 bg-white text-slate-600 hover:text-rose-600 hover:border-rose-200 hover:bg-rose-50 transition" title="Xóa lịch sử lưu trên trình duyệt">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+          <span class="hidden sm:inline">Đặt lại</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- ==================== LIBRARY VIEW ==================== -->
+    <section id="libraryView" class="fade-in space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h1 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">Thư viện bộ đề</h1>
+          <p class="text-sm text-slate-600 mt-1">Chọn bộ đề để bắt đầu ôn luyện. Điểm cao nhất, câu đánh dấu và câu làm sai được tự động lưu trên trình duyệt của bạn.</p>
+        </div>
+      </div>
+
+      <!-- Summary KPI Strip -->
+      <div id="kpiStrip" class="grid grid-cols-2 sm:grid-cols-4 gap-3"></div>
+
+      <!-- Search & Filter Bar -->
+      <div class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+        <div id="subjectFilters" class="flex flex-wrap gap-1.5"></div>
+        <div class="relative sm:w-64">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M10.5 18a7.5 7.5 0 100-15 7.5 7.5 0 000 15z"/></svg>
+          <input id="searchInput" type="text" placeholder="Tìm tên bộ đề, mã đề..." class="w-full pl-9 pr-3 py-2 text-sm bg-white border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500/30 focus:border-teal-500" />
+        </div>
+      </div>
+
+      <!-- Error banner if opened via file:// -->
+      <div id="loadErrorBanner" class="hidden rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900"></div>
+
+      <!-- Deck Grid -->
+      <div id="deckGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- ==================== QUIZ VIEW ==================== -->
+    <section id="quizView" class="hidden fade-in space-y-4">
+      <div class="bg-white border border-slate-200 rounded-xl p-3 sm:p-4 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <button id="backToLibBtn" class="p-1.5 rounded-lg border border-slate-200 hover:bg-slate-50 text-slate-600 transition shrink-0" title="Về thư viện">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="min-w-0">
+            <div id="quizDeckTitle" class="font-semibold text-slate-900 text-sm truncate"></div>
+            <div id="quizMeta" class="text-xs text-slate-500"></div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 ml-auto">
+          <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium tabular-nums">
+            <svg class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>
+            <span id="timerText">00:00</span>
+          </div>
+          <button id="toggleShuffleBtn" class="px-2.5 py-1 rounded-lg border border-slate-200 text-xs font-medium text-slate-600 hover:bg-slate-50 transition">
+            Trộn câu
+          </button>
+          <button id="bookmarkBtn" class="p-1.5 rounded-lg border border-slate-200 text-slate-500 hover:bg-amber-50 hover:text-amber-600 hover:border-amber-200 transition" title="Đánh dấu câu này">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden">
+        <div id="progressBar" class="h-full bg-teal-600 transition-all duration-300" style="width: 0%"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+        <!-- Question Card -->
+        <div class="lg:col-span-8 bg-white border border-slate-200 rounded-xl p-5 sm:p-6 shadow-sm space-y-5">
+          <div class="flex items-center justify-between gap-2">
+            <span id="questionCounter" class="text-xs font-semibold uppercase tracking-wider text-teal-700 bg-teal-50 px-2.5 py-1 rounded-md"></span>
+            <span id="questionBadge" class="text-[11px] font-medium text-slate-500"></span>
+          </div>
+
+          <div id="questionText" class="text-base sm:text-[17px] font-medium text-slate-900 leading-relaxed"></div>
+
+          <!-- Optional Question Image -->
+          <div id="questionImageBox" class="hidden rounded-xl border border-slate-200 bg-slate-50 p-3 flex justify-center"></div>
+
+          <!-- Options Container -->
+          <div id="optionsContainer" class="space-y-2.5"></div>
+
+          <!-- Explanation Box -->
+          <div id="explanationBox" class="hidden rounded-xl p-4 text-sm leading-relaxed border"></div>
+
+          <!-- Navigation -->
+          <div class="pt-2 flex items-center justify-between gap-3 border-t border-slate-100">
+            <button id="prevBtn" class="inline-flex items-center gap-1.5 px-3.5 py-2 text-sm font-medium rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed transition">
+              ← Câu trước
+            </button>
+            <span class="hidden sm:inline text-[11px] text-slate-400">Phím tắt: A–D hoặc 1–4</span>
+            <button id="nextBtn" class="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium rounded-lg bg-teal-600 text-white hover:bg-teal-700 transition">
+              Câu tiếp →
+            </button>
+          </div>
+        </div>
+
+        <!-- Navigator Sidebar -->
+        <aside class="lg:col-span-4 bg-white border border-slate-200 rounded-xl p-4 space-y-4">
+          <div class="flex items-center justify-between">
+            <div class="text-sm font-semibold text-slate-900">Danh sách câu</div>
+            <span id="answeredCount" class="text-xs text-slate-500"></span>
+          </div>
+          <div id="navGrid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-1.5 max-h-80 overflow-y-auto pr-0.5"></div>
+          <div class="flex flex-wrap gap-x-3 gap-y-1.5 text-[11px] text-slate-500 pt-2 border-t border-slate-100">
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-emerald-500 inline-block"></span>Đúng</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-rose-500 inline-block"></span>Sai</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-amber-400 inline-block"></span>Đánh dấu</span>
+            <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded bg-slate-200 inline-block"></span>Chưa làm</span>
+          </div>
+          <button id="finishBtn" class="w-full py-2 text-sm font-medium rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-900 hover:text-white hover:border-slate-900 transition">
+            Nộp bài &amp; Xem kết quả
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== RESULTS VIEW ==================== -->
+    <section id="resultsView" class="hidden fade-in space-y-5">
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 text-center space-y-4 shadow-sm">
+        <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-teal-50 border-4 border-teal-500/20 text-teal-700 font-bold text-2xl tabular-nums" id="scorePercent">0%</div>
+        <div>
+          <h2 class="text-xl font-bold text-slate-900" id="resultTitle">Hoàn thành bài ôn</h2>
+          <p class="text-sm text-slate-500 mt-1" id="resultSubtitle"></p>
+        </div>
+
+        <div class="grid grid-cols-3 max-w-md mx-auto gap-3 pt-2">
+          <div class="rounded-xl bg-emerald-50 border border-emerald-100 p-3">
+            <div class="text-lg font-bold text-emerald-700 tabular-nums" id="resCorrect">0</div>
+            <div class="text-xs text-emerald-700/80">Đúng</div>
+          </div>
+          <div class="rounded-xl bg-rose-50 border border-rose-100 p-3">
+            <div class="text-lg font-bold text-rose-700 tabular-nums" id="resWrong">0</div>
+            <div class="text-xs text-rose-700/80">Sai</div>
+          </div>
+          <div class="rounded-xl bg-slate-50 border border-slate-200 p-3">
+            <div class="text-lg font-bold text-slate-700 tabular-nums" id="resTime">00:00</div>
+            <div class="text-xs text-slate-500">Thời gian</div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-2.5 pt-3">
+          <button id="retryWrongBtn" class="hidden px-4 py-2 text-sm font-medium rounded-lg bg-rose-600 text-white hover:bg-rose-700 transition">Ôn lại các câu sai</button>
+          <button id="retryAllBtn" class="px-4 py-2 text-sm font-medium rounded-lg bg-teal-600 text-white hover:bg-teal-700 transition">Làm lại bộ đề</button>
+          <button id="resBackLibBtn" class="px-4 py-2 text-sm font-medium rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50 transition">Về thư viện</button>
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-xl p-5 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <h3 class="font-semibold text-slate-900 text-sm">Xem lại đáp án</h3>
+          <div class="flex gap-1.5">
+            <button data-revfilter="all" class="rev-filter px-2.5 py-1 rounded-md text-xs font-medium bg-slate-900 text-white">Tất cả</button>
+            <button data-revfilter="wrong" class="rev-filter px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">Chỉ câu sai</button>
+          </div>
+        </div>
+        <div id="reviewList" class="divide-y divide-slate-100"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- JSON Modal -->
+  <div id="jsonModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-xl w-full border border-slate-200 shadow-xl overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-slate-200 flex items-center justify-between">
+        <div>
+          <div class="font-semibold text-slate-900 text-sm">Cấu trúc <code class="font-mono text-teal-700">data/decks.json</code></div>
+          <div class="text-xs text-slate-500">Để thêm đề mới: upload file JSON vào <code class="font-mono">data/</code> rồi thêm 1 mục vào đây.</div>
+        </div>
+        <button id="closeJsonModalBtn" class="p-1.5 rounded-lg hover:bg-slate-100 text-slate-500">✕</button>
+      </div>
+      <div class="p-4 bg-slate-900 text-slate-100 text-xs overflow-auto max-h-96">
+        <pre id="jsonPreview" class="font-mono leading-relaxed"></pre>
+      </div>
+      <div class="px-5 py-3 bg-slate-50 border-t border-slate-200 flex items-center justify-between gap-2">
+        <span class="text-xs text-slate-500">Hỗ trợ ảnh câu hỏi (<code class="font-mono">image</code>) và ảnh đáp án (<code class="font-mono">{label, image}</code>).</span>
+        <button id="copyJsonBtn" class="px-3 py-1.5 text-xs font-medium rounded-lg bg-teal-600 text-white hover:bg-teal-700 transition shrink-0">Sao chép</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-lg bg-slate-900 text-white text-xs font-medium shadow-lg"></div>
+
+  <script>
+    const BADGE_PALETTES = [
+      "bg-indigo-50 text-indigo-700 border-indigo-100",
+      "bg-teal-50 text-teal-700 border-teal-100",
+      "bg-amber-50 text-amber-700 border-amber-100",
+      "bg-sky-50 text-sky-700 border-sky-100",
+      "bg-violet-50 text-violet-700 border-violet-100",
+      "bg-rose-50 text-rose-700 border-rose-100"
+    ];
+
+    const STORE_KEY = "onthi_dieuduong_ck1_v1";
+    function loadStore() {
+      try { return JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); }
+      catch { return {}; }
+    }
+    function saveStore(data) {
+      try { localStorage.setItem(STORE_KEY, JSON.stringify(data)); }
+      catch {}
+    }
+
+    let decks = [];
+    const deckCache = {}; // { [deckId]: questions[] }
+    let store = loadStore();
+    let activeSubject = "Tất cả";
+    let searchQuery = "";
+
+    let currentDeck = null;
+    let sessionQuestions = [];
+    let currentIndex = 0;
+    let answers = {};
+    let shuffleEnabled = false;
+    let timerSec = 0;
+    let timerInterval = null;
+    let isRetryWrongMode = false;
+    let reviewFilter = "all";
+
+    const $ = id => document.getElementById(id);
+
+    function showToast(msg) {
+      const t = $("toast");
+      t.textContent = msg;
+      t.classList.remove("hidden");
+      clearTimeout(t._timer);
+      t._timer = setTimeout(() => t.classList.add("hidden"), 2200);
+    }
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, "0");
+      const s = String(sec % 60).padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    function switchView(view) {
+      ["libraryView", "quizView", "resultsView"].forEach(id => $(id).classList.add("hidden"));
+      $(view).classList.remove("hidden");
+      if (view !== "quizView") {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function getDeckStats(deckId) {
+      if (!store[deckId]) store[deckId] = { bestPct: null, attempts: 0, wrongIds: [], bookmarks: [] };
+      return store[deckId];
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    async function loadManifest() {
+      try {
+        const res = await fetch("data/decks.json", { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        decks = await res.json();
+        $("jsonPreview").textContent = JSON.stringify(decks, null, 2);
+        $("loadErrorBanner").classList.add("hidden");
+        renderLibrary();
+      } catch (err) {
+        $("loadErrorBanner").classList.remove("hidden");
+        $("loadErrorBanner").innerHTML =
+          `<strong>Chưa tải được <code>data/decks.json</code>.</strong> Nếu bạn đang mở trực tiếp file từ máy tính (<code>file://</code>), trình duyệt sẽ chặn <code>fetch()</code> — hãy upload lên <strong>GitHub Pages</strong> để chạy đầy đủ.`;
+      }
+    }
+
+    async function loadDeckQuestions(deck) {
+      if (deckCache[deck.id]) return deckCache[deck.id];
+      const res = await fetch(deck.file, { cache: "no-store" });
+      if (!res.ok) throw new Error(`Không tải được ${deck.file}`);
+      const qs = await res.json();
+      deckCache[deck.id] = qs;
+      return qs;
+    }
+
+    function renderLibrary() {
+      const totalDecks = decks.length;
+      const totalQ = decks.reduce((s, d) => s + (d.count || 0), 0);
+      const totalAttempts = Object.values(store).reduce((s, st) => s + (st.attempts || 0), 0);
+      const totalWrong = Object.values(store).reduce((s, st) => s + (st.wrongIds ? st.wrongIds.length : 0), 0);
+
+      $("kpiStrip").innerHTML = [
+        { label: "Bộ đề", value: totalDecks, sub: "sẵn sàng ôn tập", cls: "text-slate-900" },
+        { label: "Tổng số câu", value: totalQ, sub: "kèm giải thích", cls: "text-teal-700" },
+        { label: "Lượt làm bài", value: totalAttempts, sub: "lưu trên máy này", cls: "text-indigo-700" },
+        { label: "Câu sai cần ôn", value: totalWrong, sub: "bấm nút Ôn sai", cls: totalWrong > 0 ? "text-rose-600" : "text-slate-900" }
+      ].map(k => `
+        <div class="bg-white border border-slate-200 rounded-xl p-3.5">
+          <div class="text-xs text-slate-500">${k.label}</div>
+          <div class="text-2xl font-bold tabular-nums mt-0.5 ${k.cls}">${k.value}</div>
+          <div class="text-[11px] text-slate-400 mt-0.5">${k.sub}</div>
+        </div>
+      `).join("");
+
+      const subjects = ["Tất cả", ...new Set(decks.map(d => d.subject))];
+      $("subjectFilters").innerHTML = subjects.map(sub => {
+        const active = sub === activeSubject;
+        return `<button data-subject="${escapeHtml(sub)}" class="px-3 py-1.5 rounded-lg text-xs font-medium border transition ${
+          active ? "bg-slate-900 text-white border-slate-900" : "bg-white text-slate-600 border-slate-200 hover:bg-slate-100"
+        }">${escapeHtml(sub)}</button>`;
+      }).join("");
+      $("subjectFilters").querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeSubject = btn.dataset.subject;
+          renderLibrary();
+        });
+      });
+
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = decks.filter(d => {
+        const matchSub = activeSubject === "Tất cả" || d.subject === activeSubject;
+        const matchQ = !q ||
+          (d.title || "").toLowerCase().includes(q) ||
+          (d.code || "").toLowerCase().includes(q) ||
+          (d.subject || "").toLowerCase().includes(q);
+        return matchSub && matchQ;
+      });
+
+      if (filtered.length === 0) {
+        $("deckGrid").innerHTML = `<div class="col-span-full bg-white border border-dashed border-slate-300 rounded-xl p-8 text-center text-sm text-slate-500">Không tìm thấy bộ đề phù hợp.</div>`;
+        return;
+      }
+
+      $("deckGrid").innerHTML = filtered.map((d, idx) => {
+        const st = getDeckStats(d.id);
+        const pct = st.bestPct !== null ? st.bestPct : 0;
+        const wrongCount = st.wrongIds ? st.wrongIds.length : 0;
+        const bmCount = st.bookmarks ? st.bookmarks.length : 0;
+        const badgeCls = BADGE_PALETTES[idx % BADGE_PALETTES.length];
+        return `
+          <article class="bg-white border border-slate-200 rounded-xl p-5 flex flex-col justify-between gap-4 hover:border-teal-300 hover:shadow-md transition">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full border ${badgeCls}">${escapeHtml(d.subject)}</span>
+                <span class="text-[11px] font-mono text-slate-400">${escapeHtml(d.code || d.id)}</span>
+              </div>
+              <div>
+                <h2 class="font-semibold text-slate-900 text-base leading-snug">${escapeHtml(d.title)}</h2>
+                <p class="text-xs text-slate-500 mt-1">${d.count || 0} câu hỏi${bmCount > 0 ? ` · ${bmCount} câu đánh dấu` : ""}</p>
+              </div>
+              <div class="space-y-1.5 pt-1">
+                <div class="flex items-center justify-between text-xs">
+                  <span class="text-slate-500">Điểm cao nhất</span>
+                  <span class="font-semibold tabular-nums ${st.bestPct !== null ? 'text-teal-700' : 'text-slate-400'}">${st.bestPct !== null ? st.bestPct + '%' : 'Chưa làm'}</span>
+                </div>
+                <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-teal-500 rounded-full transition-all" style="width: ${pct}%"></div>
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+              <button data-start="${escapeHtml(d.id)}" class="flex-1 py-2 px-3 rounded-lg bg-teal-600 text-white text-sm font-medium hover:bg-teal-700 transition">
+                ${st.attempts > 0 ? "Làm lại đề" : "Bắt đầu ôn"}
+              </button>
+              ${wrongCount > 0 ? `<button data-wrong="${escapeHtml(d.id)}" class="py-2 px-3 rounded-lg border border-rose-200 bg-rose-50 text-rose-700 text-xs font-medium hover:bg-rose-100 transition whitespace-nowrap">Ôn sai (${wrongCount})</button>` : ""}
+              ${bmCount > 0 ? `<button data-bm="${escapeHtml(d.id)}" class="py-2 px-3 rounded-lg border border-amber-200 bg-amber-50 text-amber-700 text-xs font-medium hover:bg-amber-100 transition whitespace-nowrap" title="Ôn các câu đã đánh dấu">★ ${bmCount}</button>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      $("deckGrid").querySelectorAll("[data-start]").forEach(btn => {
+        btn.addEventListener("click", () => startDeck(btn.dataset.start, "all"));
+      });
+      $("deckGrid").querySelectorAll("[data-wrong]").forEach(btn => {
+        btn.addEventListener("click", () => startDeck(btn.dataset.wrong, "wrong"));
+      });
+      $("deckGrid").querySelectorAll("[data-bm]").forEach(btn => {
+        btn.addEventListener("click", () => startDeck(btn.dataset.bm, "bookmark"));
+      });
+    }
+
+    function shuffleArray(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    async function startDeck(deckId, mode = "all") {
+      currentDeck = decks.find(d => d.id === deckId);
+      if (!currentDeck) return;
+      let allQuestions;
+      try {
+        allQuestions = await loadDeckQuestions(currentDeck);
+      } catch (e) {
+        showToast("Không tải được dữ liệu bộ đề");
+        return;
+      }
+
+      const st = getDeckStats(deckId);
+      isRetryWrongMode = mode === "wrong";
+
+      let pool = allQuestions;
+      if (mode === "wrong" && st.wrongIds.length > 0) {
+        pool = allQuestions.filter(q => st.wrongIds.includes(q.id));
+      } else if (mode === "bookmark" && st.bookmarks.length > 0) {
+        pool = allQuestions.filter(q => st.bookmarks.includes(q.id));
+      }
+      if (pool.length === 0) pool = allQuestions;
+
+      sessionQuestions = shuffleEnabled ? shuffleArray(pool) : [...pool];
+      currentIndex = 0;
+      answers = {};
+      timerSec = 0;
+      $("timerText").textContent = "00:00";
+
+      clearInterval(timerInterval);
+      timerInterval = setInterval(() => {
+        timerSec += 1;
+        $("timerText").textContent = formatTime(timerSec);
+      }, 1000);
+
+      $("quizDeckTitle").textContent = `${currentDeck.code || ""}${currentDeck.code ? ": " : ""}${currentDeck.title}`;
+      const modeLabel = mode === "wrong" ? `Ôn lại ${sessionQuestions.length} câu sai` : mode === "bookmark" ? `Ôn ${sessionQuestions.length} câu đánh dấu` : `${sessionQuestions.length} câu hỏi · ${currentDeck.subject}`;
+      $("quizMeta").textContent = modeLabel;
+      $("toggleShuffleBtn").className = shuffleEnabled
+        ? "px-2.5 py-1 rounded-lg border border-teal-300 bg-teal-50 text-xs font-medium text-teal-700 transition"
+        : "px-2.5 py-1 rounded-lg border border-slate-200 text-xs font-medium text-slate-600 hover:bg-slate-50 transition";
+
+      switchView("quizView");
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      const q = sessionQuestions[currentIndex];
+      const st = getDeckStats(currentDeck.id);
+      const selected = answers[q.id];
+      const isAnswered = selected !== undefined;
+      const isBookmarked = st.bookmarks.includes(q.id);
+
+      $("questionCounter").textContent = `Câu ${currentIndex + 1} / ${sessionQuestions.length}`;
+      $("questionBadge").textContent = currentDeck.subject;
+      $("questionText").textContent = q.text;
+      $("progressBar").style.width = `${((currentIndex + 1) / sessionQuestions.length) * 100}%`;
+
+      $("bookmarkBtn").className = isBookmarked
+        ? "p-1.5 rounded-lg border border-amber-300 bg-amber-50 text-amber-600 transition"
+        : "p-1.5 rounded-lg border border-slate-200 text-slate-500 hover:bg-amber-50 hover:text-amber-600 hover:border-amber-200 transition";
+      $("bookmarkBtn").querySelector("svg").setAttribute("fill", isBookmarked ? "currentColor" : "none");
+
+      // Optional image in question
+      const imgBox = $("questionImageBox");
+      if (q.image) {
+        imgBox.innerHTML = `<img src="${escapeHtml(q.image)}" alt="Hình minh họa câu hỏi" class="max-w-full max-h-72 h-auto rounded-lg object-contain" />`;
+        imgBox.classList.remove("hidden");
+      } else {
+        imgBox.innerHTML = "";
+        imgBox.classList.add("hidden");
+      }
+
+      const letters = ["A", "B", "C", "D"];
+      const container = $("optionsContainer");
+      const hasImageOptions = q.options.some(o => o && typeof o === "object" && o.image);
+      container.className = hasImageOptions ? "grid grid-cols-1 sm:grid-cols-2 gap-3" : "space-y-2.5";
+
+      container.innerHTML = q.options.map((opt, idx) => {
+        const isCorrectOpt = idx === q.answer;
+        const isChosen = idx === selected;
+        let cls = "border-slate-200 bg-white hover:border-teal-400 hover:bg-teal-50/40";
+        let badgeCls = "bg-slate-100 text-slate-700";
+
+        if (isAnswered) {
+          if (isCorrectOpt) {
+            cls = "border-emerald-500 bg-emerald-50 ring-1 ring-emerald-500/30";
+            badgeCls = "bg-emerald-600 text-white";
+          } else if (isChosen && !isCorrectOpt) {
+            cls = "border-rose-500 bg-rose-50 ring-1 ring-rose-500/30";
+            badgeCls = "bg-rose-600 text-white";
+          } else {
+            cls = "border-slate-200 bg-slate-50 opacity-70";
+          }
+        }
+
+        if (opt && typeof opt === "object" && opt.image) {
+          return `
+            <button data-opt="${idx}" ${isAnswered ? "disabled" : ""} class="opt-card text-left p-3 rounded-xl border ${cls} flex flex-col gap-2">
+              <img src="${escapeHtml(opt.image)}" alt="${escapeHtml(opt.label || letters[idx])}" class="w-full h-36 object-contain rounded-lg bg-slate-50" />
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-md text-xs font-bold flex items-center justify-center shrink-0 ${badgeCls}">${letters[idx]}</span>
+                <span class="text-sm font-medium text-slate-800">${escapeHtml(opt.label || "")}</span>
+              </div>
+            </button>
+          `;
+        }
+
+        const labelText = typeof opt === "object" ? (opt.label || "") : opt;
+        return `
+          <button data-opt="${idx}" ${isAnswered ? "disabled" : ""} class="opt-card w-full text-left px-4 py-3 rounded-xl border ${cls} flex items-start gap-3">
+            <span class="w-6 h-6 rounded-md text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 ${badgeCls}">${letters[idx]}</span>
+            <span class="text-sm sm:text-[15px] text-slate-800 leading-snug">${escapeHtml(labelText)}</span>
+          </button>
+        `;
+      }).join("");
+
+      container.querySelectorAll("[data-opt]").forEach(btn => {
+        btn.addEventListener("click", () => selectOption(Number(btn.dataset.opt)));
+      });
+
+      const exp = $("explanationBox");
+      if (isAnswered) {
+        const right = selected === q.answer;
+        exp.className = right
+          ? "rounded-xl p-4 text-sm leading-relaxed border border-emerald-200 bg-emerald-50 text-emerald-900"
+          : "rounded-xl p-4 text-sm leading-relaxed border border-rose-200 bg-rose-50 text-rose-900";
+        exp.innerHTML = `<div class="font-semibold mb-1">${right ? "✓ Chính xác!" : `✗ Chưa đúng — Đáp án đúng là ${letters[q.answer]}`}</div>${q.explain ? `<div>${escapeHtml(q.explain)}</div>` : ""}`;
+        exp.classList.remove("hidden");
+      } else {
+        exp.classList.add("hidden");
+      }
+
+      $("prevBtn").disabled = currentIndex === 0;
+      $("nextBtn").textContent = currentIndex === sessionQuestions.length - 1 ? "Xem kết quả ✓" : "Câu tiếp →";
+
+      const answeredCount = Object.keys(answers).length;
+      $("answeredCount").textContent = `${answeredCount}/${sessionQuestions.length} đã làm`;
+      $("navGrid").innerHTML = sessionQuestions.map((item, idx) => {
+        const sel = answers[item.id];
+        const mark = st.bookmarks.includes(item.id);
+        let btnCls = "bg-slate-100 text-slate-700 border-slate-200";
+        if (sel !== undefined) {
+          btnCls = sel === item.answer ? "bg-emerald-500 text-white border-emerald-600" : "bg-rose-500 text-white border-rose-600";
+        }
+        const ringCls = idx === currentIndex ? "ring-2 ring-offset-1 ring-teal-500" : "";
+        return `<button data-goto="${idx}" class="relative h-8 rounded-lg border text-xs font-semibold transition ${btnCls} ${ringCls}">
+          ${idx + 1}
+          ${mark ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400 border border-white"></span>' : ""}
+        </button>`;
+      }).join("");
+
+      $("navGrid").querySelectorAll("[data-goto]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          currentIndex = Number(btn.dataset.goto);
+          renderQuestion();
+        });
+      });
+    }
+
+    function selectOption(optIdx) {
+      const q = sessionQuestions[currentIndex];
+      if (answers[q.id] !== undefined) return;
+      answers[q.id] = optIdx;
+      renderQuestion();
+    }
+
+    function renderReviewList() {
+      const letters = ["A", "B", "C", "D"];
+      const items = sessionQuestions.filter(q => reviewFilter === "all" || answers[q.id] !== q.answer);
+      if (items.length === 0) {
+        $("reviewList").innerHTML = `<div class="py-6 text-center text-sm text-emerald-700">Bạn không có câu sai nào trong lượt này!</div>`;
+        return;
+      }
+      $("reviewList").innerHTML = items.map(q => {
+        const sel = answers[q.id];
+        const ok = sel === q.answer;
+        const optText = i => {
+          const o = q.options[i];
+          return o && typeof o === "object" ? (o.label || "") : (o || "");
+        };
+        return `
+          <div class="py-3.5 space-y-1">
+            <div class="flex items-start justify-between gap-3">
+              <div class="text-sm font-medium text-slate-900">${escapeHtml(q.text)}</div>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full shrink-0 ${ok ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700'}">${ok ? 'Đúng' : sel === undefined ? 'Bỏ qua' : 'Sai'}</span>
+            </div>
+            <div class="text-xs text-slate-600">
+              ${sel !== undefined && !ok ? `<span class="text-rose-600">Bạn chọn: ${letters[sel]}. ${escapeHtml(optText(sel))} · </span>` : ""}
+              <span class="text-emerald-700 font-medium">Đáp án: ${letters[q.answer]}. ${escapeHtml(optText(q.answer))}</span>
+            </div>
+            ${q.explain ? `<div class="text-xs text-slate-500">${escapeHtml(q.explain)}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function finishQuiz() {
+      const total = sessionQuestions.length;
+      let correct = 0;
+      const wrongIdsNow = [];
+      sessionQuestions.forEach(q => {
+        if (answers[q.id] === q.answer) correct += 1;
+        else wrongIdsNow.push(q.id);
+      });
+      const pct = Math.round((correct / Math.max(1, total)) * 100);
+
+      const st = getDeckStats(currentDeck.id);
+      st.attempts = (st.attempts || 0) + 1;
+      if (!isRetryWrongMode) {
+        if (st.bestPct === null || pct > st.bestPct) st.bestPct = pct;
+        st.wrongIds = wrongIdsNow;
+      } else {
+        st.wrongIds = st.wrongIds.filter(id => wrongIdsNow.includes(id));
+      }
+      saveStore(store);
+
+      $("scorePercent").textContent = `${pct}%`;
+      $("resultTitle").textContent = pct >= 85 ? "Xuất sắc!" : pct >= 65 ? "Làm rất tốt!" : "Cần ôn thêm các câu sai nhé";
+      $("resultSubtitle").textContent = `${currentDeck.code || ""} — ${currentDeck.title} · Đúng ${correct}/${total} câu`;
+      $("resCorrect").textContent = correct;
+      $("resWrong").textContent = total - correct;
+      $("resTime").textContent = formatTime(timerSec);
+
+      const retryWrongBtn = $("retryWrongBtn");
+      if (wrongIdsNow.length > 0) {
+        retryWrongBtn.textContent = `Ôn lại ${wrongIdsNow.length} câu sai`;
+        retryWrongBtn.classList.remove("hidden");
+      } else {
+        retryWrongBtn.classList.add("hidden");
+      }
+
+      reviewFilter = "all";
+      document.querySelectorAll(".rev-filter").forEach(b => {
+        b.className = b.dataset.revfilter === "all"
+          ? "rev-filter px-2.5 py-1 rounded-md text-xs font-medium bg-slate-900 text-white"
+          : "rev-filter px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200";
+      });
+      renderReviewList();
+      switchView("resultsView");
+    }
+
+    // Events
+    $("brandBtn").addEventListener("click", () => { switchView("libraryView"); renderLibrary(); });
+    $("backToLibBtn").addEventListener("click", () => { switchView("libraryView"); renderLibrary(); });
+    $("resBackLibBtn").addEventListener("click", () => { switchView("libraryView"); renderLibrary(); });
+
+    $("searchInput").addEventListener("input", e => {
+      searchQuery = e.target.value;
+      renderLibrary();
+    });
+
+    $("prevBtn").addEventListener("click", () => {
+      if (currentIndex > 0) { currentIndex--; renderQuestion(); }
+    });
+    $("nextBtn").addEventListener("click", () => {
+      if (currentIndex < sessionQuestions.length - 1) { currentIndex++; renderQuestion(); }
+      else finishQuiz();
+    });
+    $("finishBtn").addEventListener("click", finishQuiz);
+
+    $("toggleShuffleBtn").addEventListener("click", () => {
+      shuffleEnabled = !shuffleEnabled;
+      showToast(shuffleEnabled ? "Đã bật trộn thứ tự câu hỏi" : "Đã tắt trộn câu hỏi");
+      startDeck(currentDeck.id, isRetryWrongMode ? "wrong" : "all");
+    });
+
+    $("bookmarkBtn").addEventListener("click", () => {
+      const q = sessionQuestions[currentIndex];
+      const st = getDeckStats(currentDeck.id);
+      if (st.bookmarks.includes(q.id)) {
+        st.bookmarks = st.bookmarks.filter(id => id !== q.id);
+        showToast("Đã bỏ đánh dấu câu này");
+      } else {
+        st.bookmarks.push(q.id);
+        showToast("Đã đánh dấu câu này");
+      }
+      saveStore(store);
+      renderQuestion();
+    });
+
+    $("retryAllBtn").addEventListener("click", () => startDeck(currentDeck.id, "all"));
+    $("retryWrongBtn").addEventListener("click", () => startDeck(currentDeck.id, "wrong"));
+
+    document.querySelectorAll(".rev-filter").forEach(btn => {
+      btn.addEventListener("click", () => {
+        reviewFilter = btn.dataset.revfilter;
+        document.querySelectorAll(".rev-filter").forEach(b => {
+          b.className = b.dataset.revfilter === reviewFilter
+            ? "rev-filter px-2.5 py-1 rounded-md text-xs font-medium bg-slate-900 text-white"
+            : "rev-filter px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200";
+        });
+        renderReviewList();
+      });
+    });
+
+    $("resetProgressBtn").addEventListener("click", () => {
+      store = {};
+      saveStore(store);
+      renderLibrary();
+      showToast("Đã xóa toàn bộ lịch sử ôn tập");
+    });
+
+    $("viewJsonBtn").addEventListener("click", () => $("jsonModal").classList.remove("hidden"));
+    $("closeJsonModalBtn").addEventListener("click", () => $("jsonModal").classList.add("hidden"));
+    $("jsonModal").addEventListener("click", e => {
+      if (e.target === $("jsonModal")) $("jsonModal").classList.add("hidden");
+    });
+    $("copyJsonBtn").addEventListener("click", () => {
+      const text = $("jsonPreview").textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("Đã sao chép decks.json")).catch(() => fallbackCopy(text));
+      } else fallbackCopy(text);
+    });
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showToast("Đã sao chép decks.json");
+    }
+
+    document.addEventListener("keydown", e => {
+      if ($("quizView").classList.contains("hidden")) return;
+      const k = e.key.toLowerCase();
+      const map = { "1": 0, "a": 0, "2": 1, "b": 1, "3": 2, "c": 2, "4": 3, "d": 3 };
+      if (k in map) selectOption(map[k]);
+      if (k === "arrowright" || k === "enter") {
+        if (currentIndex < sessionQuestions.length - 1) { currentIndex++; renderQuestion(); }
+      }
+      if (k === "arrowleft" && currentIndex > 0) { currentIndex--; renderQuestion(); }
+    });
+
+    loadManifest();
+  </script>
+</body>
+</html>
