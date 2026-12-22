@@ -1,0 +1,602 @@
+[
+  {
+    "id": "679-q1",
+    "text": "Câu 1: Theo ERAS phẫu thuật tim, mục tiêu rút NKQ sớm là trong vòng:",
+    "options": [
+      "12 giờ",
+      "48 giờ",
+      "6 giờ",
+      "24 giờ"
+    ],
+    "answer": 2,
+    "explain": "Theo khuyến cáo ERAS phẫu thuật tim, mục tiêu rút nội khí quản (NKQ) sớm là trong vòng 6 giờ sau mổ."
+  },
+  {
+    "id": "679-q2",
+    "text": "Câu 2: Người bệnh không đáp ứng, chỉ thở ngáp cá. Điều dưỡng hiểu đúng dấu hiệu này là:",
+    "options": [
+      "Dấu hiệu ngừng tuần hoàn, phải ép tim ngay",
+      "Dấu hiệu phục hồi hô hấp nên tiếp tục theo dõi NEWS2",
+      "Người bệnh còn thở tự nhiên nên chỉ cần cho thở oxy",
+      "Tắc đường thở nhẹ nên chỉ cần hút đàm và nghiêng đầu"
+    ],
+    "answer": 0,
+    "explain": "Thở ngáp cá ở người bệnh không đáp ứng là dấu hiệu ngừng tuần hoàn, cần ép tim ngoài lồng ngực ngay."
+  },
+  {
+    "id": "679-q3",
+    "text": "Câu 3: Khi hồi sinh tim phổi cho người bệnh đã đặt NKQ, người bóp bóng thực hiện:",
+    "options": [
+      "30 ép : 2 thổi, dừng ép khi thổi",
+      "1 nhịp thổi mỗi 6 giây, ép tim không dừng",
+      "15 ép : 2 thổi, ép tim không dừng",
+      "1 nhịp thổi mỗi 3 giây, dừng ép khi thổi"
+    ],
+    "answer": 1,
+    "explain": "Khi đã đặt NKQ, thông khí 1 nhịp mỗi 6 giây (10 lần/phút) và ép tim liên tục không dừng."
+  },
+  {
+    "id": "679-q4",
+    "text": "Câu 4: Trong hồi sinh tim phổi, EtCO2 dưới 10 mmHg suốt nhiều phút gợi ý và điều dưỡng cần:",
+    "options": [
+      "NKQ đúng vị trí: chuẩn bị sốc điện ngay",
+      "Ép tim kém: kiểm tra độ sâu, tần số, đổi người ép",
+      "Thông khí tốt: giữ nguyên, không cần thay đổi",
+      "Đã có ROSC: dừng ép và kiểm tra mạch"
+    ],
+    "answer": 1,
+    "explain": "EtCO₂ < 10 mmHg kéo dài trong CPR phản ánh ép tim chưa hiệu quả; cần kiểm tra độ sâu, tần số và đổi người ép."
+  },
+  {
+    "id": "679-q5",
+    "text": "Câu 5: Vì sao điều dưỡng phải theo dõi sát ý thức, co giật ở người bệnh hạ Na+ nhược trương cấp?",
+    "options": [
+      "Nước đi vào tế bào não gây phù não khi não chưa kịp thích nghi",
+      "Na+ thấp trực tiếp gây hạ đường huyết não",
+      "Nước rút khỏi tế bào não làm não co lại, dễ rách mạch nhỏ",
+      "Na+ thấp làm tăng K+ máu gây loạn nhịp và mất ý thức"
+    ],
+    "answer": 0,
+    "explain": "Trong hạ Na⁺ nhược trương cấp, nước đi vào tế bào não gây phù não dẫn tới rối loạn ý thức và co giật."
+  },
+  {
+    "id": "679-q6",
+    "text": "Câu 6: Khi truyền calci tĩnh mạch, thực hành an toàn của điều dưỡng là:",
+    "options": [
+      "Tiêm nhanh qua kim nhỏ ngoại vi, không cần monitor",
+      "Không truyền chung bicarbonat; theo dõi ECG, vị trí truyền",
+      "Truyền chung đường bicarbonat để tiết kiệm đường truyền",
+      "Pha chung với phosphat để bù đồng thời hai điện giải"
+    ],
+    "answer": 1,
+    "explain": "Calci kết tủa với bicarbonat/phosphat nên không truyền chung; cần theo dõi ECG và vị trí đường truyền."
+  },
+  {
+    "id": "679-q7",
+    "text": "Câu 7: Khi dùng mặt nạ oxy đơn giản, lưu lượng tối thiểu điều dưỡng phải cài để tránh hít lại CO2 là:",
+    "options": [
+      "3 L/phút",
+      "1 L/phút",
+      "2 L/phút",
+      "5 L/phút"
+    ],
+    "answer": 3,
+    "explain": "Mặt nạ oxy đơn giản phải cài tối thiểu 5 L/phút để đẩy CO₂ ra ngoài, tránh hít lại CO₂."
+  },
+  {
+    "id": "679-q8",
+    "text": "Câu 8: Người bệnh hạ Na+ : 08:00 ngày 1 Na+ 112; 14:00: 119; 20:00: 121; 02:00 ngày 2: 124 mmol/L, tiểu nhiều nước trong. Nhận định đúng của điều dưỡng là:",
+    "options": [
+      "Trần 24 giờ là 122; lúc 02:00 đã vượt trần: báo bác sĩ ngay",
+      "Trần 24 giờ là 130; Na+ còn trong giới hạn: tiếp tục theo y lệnh",
+      "Trần 24 giờ là 122; chưa đủ 24 giờ nên chưa cần báo cáo",
+      "Trần 24 giờ là 117; đã vượt từ 14:00: tự ngừng mọi dịch truyền"
+    ],
+    "answer": 0,
+    "explain": "Trần tăng Na⁺ trong 24 giờ là 112 + 10 = 122 mmol/L. Lúc 02:00 Na⁺ lên 124 (vượt trần sớm) → báo bác sĩ ngay."
+  },
+  {
+    "id": "679-q9",
+    "text": "Câu 9: Người bệnh thiếu máu nặng, Hb 7,5 g/dL, SaO2 98%. Điều dưỡng cần hiểu đúng về tình trạng cung cấp oxy cho mô của người bệnh này là:",
+    "options": [
+      "Tăng FiO2 tối đa sẽ bù được hoàn toàn phần thiếu hụt do Hb thấp",
+      "SpO2 98% bảo đảm mô nhận đủ oxy, không cần báo bác sĩ về Hb",
+      "CaO2 của người bệnh ngang người có Hb 15 g/dL vì SaO2 như nhau",
+      "SpO2 cao nhưng lượng oxy chở tới mô vẫn thấp vì CaO2 phụ thuộc Hb"
+    ],
+    "answer": 3,
+    "explain": "CaO₂ phụ thuộc chủ yếu vào nồng độ Hb; dù SpO₂ 98%, thiếu máu nặng (Hb 7,5 g/dL) vẫn làm giảm mạnh oxy tới mô."
+  },
+  {
+    "id": "679-q10",
+    "text": "Câu 10: Cơ chế gây hội chứng TUR sau cắt đốt nội soi là:",
+    "options": [
+      "Cục máu đông gây bít sonde, trào ngược làm suy thận cấp",
+      "Mất máu qua dịch rửa gây sốc giảm thể tích và tăng Na+",
+      "Vi khuẩn từ dịch rửa vào máu gây nhiễm khuẩn huyết đường niệu",
+      "Hấp thu dịch rửa không điện giải gây hạ Na+ pha loãng"
+    ],
+    "answer": 3,
+    "explain": "Hội chứng TUR do hấp thu dịch rửa không điện giải vào tuần hoàn gây hạ Na⁺ máu pha loãng."
+  },
+  {
+    "id": "679-q11",
+    "text": "Câu 11: Theo BTS 2017, đích SpO2 khi thở oxy của đa số người bệnh cấp tính là:",
+    "options": [
+      "88-92%",
+      "98-100%",
+      "94-98%",
+      "90-94%"
+    ],
+    "answer": 2,
+    "explain": "Theo BTS 2017, đích SpO₂ của đa số người bệnh cấp tính (không có nguy cơ tăng CO₂) là 94–98%."
+  },
+  {
+    "id": "679-q12",
+    "text": "Câu 12: Người bệnh COPD thở mặt nạ túi dự trữ 15 L/phút, SpO2 99%, ngủ gà dần; pH 7,25; PaCO2 72 mmHg. Xử trí đúng của điều dưỡng là:",
+    "options": [
+      "Tăng lưu lượng oxy vì người bệnh ngủ gà, tiếp tục theo dõi SpO2 và báo khi SpO2 dưới 94%",
+      "Giữ nguyên dụng cụ vì SpO2 đang tốt, để người bệnh ngủ và đánh giá lại vào ca sau",
+      "Ngừng oxy ngay để kích thích người bệnh tự thở, lấy khí máu lại sau 30-60 phút",
+      "Báo bác sĩ theo ISBAR, đổi sang Venturi 24-28%, đích 88-92%, khí máu lại"
+    ],
+    "answer": 3,
+    "explain": "COPD tăng CO₂ máu (pH 7,25; PaCO₂ 72) bị ngộ độc oxy liều cao; cần báo ISBAR, đổi Venturi 24–28%, đích 88–92% và làm lại khí máu."
+  },
+  {
+    "id": "679-q13",
+    "text": "Câu 13: Khi điều chỉnh hạ Na+, Na+ không được tăng quá bao nhiêu trong 24 giờ đầu?",
+    "options": [
+      "5 mmol/L",
+      "15 mmol/L",
+      "10 mmol/L",
+      "20 mmol/L"
+    ],
+    "answer": 2,
+    "explain": "Mục tiêu an toàn khi điều chỉnh hạ Na⁺ mạn là không tăng quá 10 mmol/L trong 24 giờ đầu (để tránh hủy myelin cầu não)."
+  },
+  {
+    "id": "679-q14",
+    "text": "Câu 14: Người bệnh nghi nhiễm khuẩn huyết có y lệnh cấy máu và kháng sinh. Điều dưỡng thực hiện đúng là:",
+    "options": [
+      "Hoãn kháng sinh đến khi có kết quả cấy máu để chọn đúng thuốc",
+      "Cấy máu trước kháng sinh, nếu việc này không làm chậm kháng sinh",
+      "Chỉ cấy máu khi người bệnh hết sốt để tránh dương tính giả",
+      "Dùng kháng sinh trước rồi cấy máu sau liều đầu để tránh sốt"
+    ],
+    "answer": 1,
+    "explain": "Cấy máu trước khi dùng kháng sinh nhưng không được làm chậm trễ liều kháng sinh đầu tiên."
+  },
+  {
+    "id": "679-q15",
+    "text": "Câu 15: Người bệnh nhiễm khuẩn tiết niệu: mạch 118 lần/phút, HA 86/50 mmHg, CRT 4 giây, nước tiểu 15 mL/giờ. Kết quả tính và hành động đúng của điều dưỡng là:",
+    "options": [
+      "MAP ≈ 62, shock index ≈ 1,4: báo bác sĩ ngay",
+      "MAP ≈ 73, shock index ≈ 1,4: chỉ cần bù dịch đường uống",
+      "MAP ≈ 62, shock index ≈ 0,7: chờ kết quả lactat rồi mới báo",
+      "MAP ≈ 68, shock index ≈ 0,7: tiếp tục theo dõi mỗi 4 giờ"
+    ],
+    "answer": 0,
+    "explain": "MAP = (86 + 2×50)/3 = 62 mmHg; Shock Index = 118/86 ≈ 1,37 (≈ 1,4) → báo bác sĩ ngay."
+  },
+  {
+    "id": "679-q16",
+    "text": "Câu 16: Thang đánh giá đau phù hợp cho người bệnh đặt NKQ, an thần, không tự báo cáo được là:",
+    "options": [
+      "CAM-ICU",
+      "NRS",
+      "NEWS2",
+      "CPOT"
+    ],
+    "answer": 3,
+    "explain": "CPOT (Critical-Care Pain Observation Tool) phù hợp đánh giá đau ở người bệnh nặng không tự báo cáo được."
+  },
+  {
+    "id": "679-q17",
+    "text": "Câu 17: Dấu hiệu nào phản ánh cơ chế bù trừ của sốc, có thể xuất hiện TRƯỚC khi tụt HA?",
+    "options": [
+      "Mạch chậm, da ấm, hiệu áp rộng, tiểu nhiều",
+      "Hôn mê, đồng tử giãn, ngừng thở",
+      "Suy đa cơ quan dù đã hồi sức",
+      "Mạch nhanh, da lạnh, hiệu áp hẹp, tiểu ít"
+    ],
+    "answer": 3,
+    "explain": "Giai đoạn bù trừ của sốc: mạch nhanh, da lạnh, hiệu áp hẹp và tiểu ít (có thể xuất hiện trước khi tụt HA)."
+  },
+  {
+    "id": "679-q18",
+    "text": "Câu 18: Người bệnh 75 tuổi, ngày 1 sau mổ bụng, giảm đau opioid, thở oxy gọng mũi 3 L/phút; đêm khó đánh thức, thở chậm nông, SpO2 95%. Xử trí đúng của điều dưỡng là:",
+    "options": [
+      "Ngưng liều opioid kế tiếp, kích thích, báo bác sĩ ngay",
+      "Tăng oxy lên mặt nạ túi dự trữ và để người bệnh ngủ tiếp",
+      "Giữ nguyên chăm sóc vì SpO2 95% cho thấy thông khí vẫn đảm bảo",
+      "Cho liều opioid kế tiếp đúng giờ để phòng đau làm thở nông"
+    ],
+    "answer": 0,
+    "explain": "Dấu hiệu ức chế hô hấp do opioid (khó đánh thức, thở chậm nông) dù SpO₂ còn 95% → ngưng liều kế tiếp, kích thích, báo bác sĩ ngay."
+  },
+  {
+    "id": "679-q19",
+    "text": "Câu 19: Niêm mạc hậu môn nhân tạo chuyển tím sẫm sau mổ. Điều dưỡng cần:",
+    "options": [
+      "Bôi thuốc sát khuẩn lên niêm mạc và ghi hồ sơ",
+      "Xem là bình thường trong những ngày đầu sau mổ",
+      "Báo bác sĩ ngay vì đây là dấu hiệu bất thường",
+      "Thay túi rộng hơn và theo dõi đến ca sau"
+    ],
+    "answer": 2,
+    "explain": "Niêm mạc hậu môn nhân tạo tím sẫm là dấu hiệu thiếu máu/nguy cơ hoại tử, cần báo bác sĩ ngay."
+  },
+  {
+    "id": "679-q20",
+    "text": "Câu 20: Người bệnh giờ thứ 3 sau CABG: dẫn lưu trung thất 250 - 220 - 10 mL/giờ, TM cổ nổi, mạch 125 lần/phút, HA 80/60 mmHg, CVP 8 -> 18 mmHg. Xử trí đúng của điều dưỡng là:",
+    "options": [
+      "Ghi nhận hết chảy máu, giảm tần suất theo dõi dẫn lưu, báo vào lần khám sau",
+      "Báo ngay, kiểm tra ống, chuẩn bị siêu âm tại giường, bộ mở ngực",
+      "Truyền nhanh dịch để hạ CVP, chờ dẫn lưu ra lại rồi mới báo bác sĩ",
+      "Kẹp ống dẫn lưu, chườm ấm vùng ngực và đo lại CVP sau 2 giờ"
+    ],
+    "answer": 1,
+    "explain": "Dẫn lưu giảm đột ngột (250→220→10 mL/giờ) kèm tụt HA, TM cổ nổi, CVP tăng vọt gợi ý tắc ống gây chèn ép tim cấp."
+  },
+  {
+    "id": "679-q21",
+    "text": "Câu 21: Với nhịp không có chỉ định sốc điện, adrenalin 1 mg được lặp lại mỗi:",
+    "options": [
+      "3-5 phút",
+      "6-8 phút",
+      "10-15 phút",
+      "1-2 phút"
+    ],
+    "answer": 0,
+    "explain": "Với nhịp không sốc điện (PEA/Asystole), tiêm adrenalin 1 mg tĩnh mạch lặp lại mỗi 3–5 phút."
+  },
+  {
+    "id": "679-q22",
+    "text": "Câu 22: Người bệnh xẹp phổi sau mổ: điều dưỡng đã tăng oxy theo y lệnh nhưng SpO2 vẫn thấp. Phân tích nào giải thích đúng hiện tượng này?",
+    "options": [
+      "Giảm FiO2 khí trời: oxy trong khí hít vào thấp nên cần đổi sang gọng mũi",
+      "Bất xứng V/Q: tăng FiO2 thường cải thiện rõ nên cần tăng tiếp oxy",
+      "Giảm thông khí: tăng FiO2 làm SpO2 tăng nhanh nhưng che lấp tăng CO2",
+      "Shunt: máu qua vùng phổi không có khí nên đáp ứng kém với tăng FiO2"
+    ],
+    "answer": 3,
+    "explain": "Xẹp phổi gây shunt trong phổi (máu qua vùng phế nang không có khí) nên đáp ứng kém với việc tăng FiO₂."
+  },
+  {
+    "id": "679-q23",
+    "text": "Câu 23: Chăm sóc bóng chèn NKQ đúng là:",
+    "options": [
+      "Bơm theo cảm giác tay đến khi bóng thật căng",
+      "Giữ áp lực 40-50 cmH2O để tránh hít sặc",
+      "Xả hết bóng chèn mỗi giờ để tránh loét khí quản",
+      "Đo bằng áp kế, giữ áp lực 20-30 cmH2O"
+    ],
+    "answer": 3,
+    "explain": "Áp lực bóng chèn NKQ an toàn là 20–30 cmH₂O, kiểm tra bằng áp kế chuyên dụng."
+  },
+  {
+    "id": "679-q24",
+    "text": "Câu 24: Hạ K+ được xem là nặng khi K+ máu dưới:",
+    "options": [
+      "2,5 mmol/L",
+      "4,0 mmol/L",
+      "3,5 mmol/L",
+      "3,0 mmol/L"
+    ],
+    "answer": 0,
+    "explain": "Hạ kali máu nặng khi K⁺ máu < 2,5 mmol/L (tăng nguy cơ loạn nhịp nguy hiểm)."
+  },
+  {
+    "id": "679-q25",
+    "text": "Câu 25: Bóp bóng quá nhanh, quá mạnh trong hồi sinh tim phổi gây hậu quả nào?",
+    "options": [
+      "Giảm áp lực lồng ngực, tăng máu về tim, giảm CO2 máu có lợi",
+      "Tăng cung lượng tim, tăng tưới máu vành, ROSC sớm hơn",
+      "Tăng EtCO2 đột ngột, phản ánh chất lượng ép tim tốt",
+      "Tăng áp lực lồng ngực, giảm máu về tim, chướng dạ dày"
+    ],
+    "answer": 3,
+    "explain": "Bóp bóng quá nhanh/mạnh làm tăng áp lực lồng ngực, giảm máu hồi lưu về tim và gây chướng hơi dạ dày."
+  },
+  {
+    "id": "679-q26",
+    "text": "Câu 26: Sau bolus NaCl 3% 150 mL trong 20 phút, thời điểm kiểm tra Na+ là:",
+    "options": [
+      "Sau 20 phút",
+      "Sau 2 giờ",
+      "Sau 24 giờ",
+      "Sau 6 giờ"
+    ],
+    "answer": 0,
+    "explain": "Sau mỗi bolus NaCl 3% 150 mL trong 20 phút, kiểm tra lại Na⁺ máu ngay sau 20 phút để đánh giá đáp ứng."
+  },
+  {
+    "id": "679-q27",
+    "text": "Câu 27: Theo ngưỡng được học, người bệnh có NEWS2 ≥ 7 thì điều dưỡng cần:",
+    "options": [
+      "Ghi hồ sơ và tiếp tục theo dõi",
+      "Gọi đội đáp ứng nhanh",
+      "Báo trong buổi giao ban sáng",
+      "Đo lại ở ca trực sau"
+    ],
+    "answer": 1,
+    "explain": "Điểm NEWS2 ≥ 7 là ngưỡng nguy cơ lâm sàng cao, cần kích hoạt đội đáp ứng nhanh (RRT) ngay."
+  },
+  {
+    "id": "679-q28",
+    "text": "Câu 28: Thực hành nào đúng khi chăm sóc đường truyền noradrenalin?",
+    "options": [
+      "Tự giảm tốc độ khi HA đạt đích rồi báo bác sĩ vào lần khám sau",
+      "Bơm kháng sinh nhanh qua chạc ba đường này để tiết kiệm đường truyền",
+      "Dùng bơm tiêm điện, đường riêng, đối chiếu kép khi pha và chỉnh liều",
+      "Chờ bơm báo hết thuốc rồi mới chuẩn bị bơm mới để tránh lãng phí"
+    ],
+    "answer": 2,
+    "explain": "Noradrenalin là thuốc vận mạch nguy cơ cao: dùng bơm tiêm điện, đường truyền riêng, đối chiếu kép khi pha và chỉnh liều."
+  },
+  {
+    "id": "679-q29",
+    "text": "Câu 29: Tiêu chuẩn ép tim chất lượng cao ở người lớn là:",
+    "options": [
+      "120-140 lần/phút, sâu trên 6 cm",
+      "80-100 lần/phút, sâu 3-4 cm",
+      "100-120 lần/phút, sâu 5-6 cm",
+      "100-120 lần/phút, sâu 3-4 cm"
+    ],
+    "answer": 2,
+    "explain": "Ép tim chất lượng cao ở người lớn: tần số 100–120 lần/phút, độ sâu 5–6 cm, để lồng ngực nở lại hoàn toàn."
+  },
+  {
+    "id": "679-q30",
+    "text": "Câu 30: Người bệnh nữ, cao 160 cm, ARDS, thở máy. Khi đối chiếu cài đặt máy thở, Vt 6 mL/kg theo cân nặng lý tưởng (PBW = 45,5 + 0,91 × (chiều cao - 152,4)) xấp xỉ:",
+    "options": [
+      "360 mL",
+      "275 mL",
+      "315 mL",
+      "450 mL"
+    ],
+    "answer": 2,
+    "explain": "PBW = 45,5 + 0,91 × (160 - 152,4) = 52,4 kg → Vt = 6 × 52,4 ≈ 315 mL."
+  },
+  {
+    "id": "679-q31",
+    "text": "Câu 31: Người bệnh bù KCl 2 ngày nhưng K+ vẫn thấp. Đề xuất phù hợp của điều dưỡng là:",
+    "options": [
+      "Đề xuất tiêm chậm ống KCl để bù nhanh hơn",
+      "Đề xuất kiểm tra Mg2+ vì thiếu Mg2+ làm K+ kháng trị",
+      "Đề xuất ngừng KCl vì bù K+ không còn tác dụng",
+      "Đề xuất kiểm tra phosphat vì thiếu phosphat làm K+ kháng trị"
+    ],
+    "answer": 1,
+    "explain": "Hạ Mg²⁺ làm rối loạn kênh kali ở thận gây hạ K⁺ kháng trị; cần kiểm tra và bù Mg²⁺ đồng thời."
+  },
+  {
+    "id": "679-q32",
+    "text": "Câu 32: Người bệnh COPD đợt cấp đang thở oxy, y lệnh không ghi đích SpO2. Hành động đúng của điều dưỡng là:",
+    "options": [
+      "Tự chuẩn độ oxy để giữ SpO2 99-100% cho đến khi có y lệnh mới",
+      "Giữ nguyên lưu lượng và chờ đến lần khám bệnh sáng hôm sau",
+      "Hỏi lại bác sĩ về đích SpO2 (nhóm tăng CO2 thường 88-92%)",
+      "Ngừng oxy ngay vì người bệnh COPD không được thở oxy"
+    ],
+    "answer": 2,
+    "explain": "Khi y lệnh oxy ở người bệnh COPD chưa ghi rõ đích SpO₂, cần hỏi lại bác sĩ (nhóm nguy cơ tăng CO₂ thường đặt 88–92%)."
+  },
+  {
+    "id": "679-q33",
+    "text": "Câu 33: Người bệnh đang điều chỉnh hạ Na+ bỗng tiểu nhiều, nước trong. Điều dưỡng cần:",
+    "options": [
+      "Ghi nhận là dấu hiệu tốt của thận và tiếp tục theo dõi hằng ca",
+      "Báo bác sĩ ngay vì thải nước tự do có thể làm Na+ tăng nhanh",
+      "Rút sonde tiểu để giảm kích thích bàng quang",
+      "Tự tăng tốc độ NaCl 3% để bù lượng nước tiểu đã mất"
+    ],
+    "answer": 1,
+    "explain": "Tiểu nhiều nước trong khi đang bù Na⁺ phản ánh thải nước tự do, có nguy cơ làm Na⁺ tăng quá nhanh → báo bác sĩ ngay."
+  },
+  {
+    "id": "679-q34",
+    "text": "Câu 34: Người bệnh sốc nhiễm khuẩn truyền noradrenalin, HA xâm lấn giảm dần 108/60 -> 86/52 mmHg nhưng tỉnh, CRT 2 giây, nước tiểu đều; sóng HA tù, mất khuyết. Điều dưỡng cần làm trước tiên là:",
+    "options": [
+      "Loại bọt khí, chỉnh 0, đối chiếu HA băng quấn rồi báo bác sĩ",
+      "Truyền nhanh dịch tinh thể rồi báo bác sĩ khi HA hồi phục",
+      "Rút catheter động mạch và chuyển sang chỉ đo HA băng quấn",
+      "Tăng tốc độ noradrenalin theo mức HA hiển thị trên monitor"
+    ],
+    "answer": 0,
+    "explain": "Sóng HA tù, mất khuyết kèm lâm sàng còn ổn gợi ý giảm dao động (bọt khí/gấp dây) → kiểm tra kỹ thuật trước khi chỉnh vận mạch."
+  },
+  {
+    "id": "679-q35",
+    "text": "Câu 35: Người bệnh tăng huyết áp mạn (HA nền ≈ 160/90 mmHg), tiêu chảy 3 ngày; HA 112/70 mmHg, mạch 104 lần/phút, CRT 4 giây, nước tiểu rất ít. Nhận định đúng của điều dưỡng là:",
+    "options": [
+      "Chưa sốc vì tụt HA là tiêu chuẩn bắt buộc để chẩn đoán sốc",
+      "Chỉ mất nước nhẹ vì mạch 104 lần/phút là đáp ứng bình thường khi tiêu chảy",
+      "Có dấu hiệu sốc dù HA \"bình thường\" vì đã giảm tưới máu",
+      "Chưa sốc vì HA tâm thu còn trên 90 mmHg, chỉ cần theo dõi ở ca sau"
+    ],
+    "answer": 2,
+    "explain": "Người bệnh tăng huyết áp mạn có thể bị sốc/giảm tưới máu ngay cả khi HA 112/70 mmHg (thấp hơn nhiều so với nền 160/90)."
+  },
+  {
+    "id": "679-q36",
+    "text": "Câu 36: Dấu hiệu nào của thiếu oxy là dấu hiệu MUỘN, điều dưỡng không được chờ đến khi xuất hiện mới báo cáo?",
+    "options": [
+      "Tím môi, tím đầu chi",
+      "Nhịp tim nhanh",
+      "Thở nhanh, co kéo cơ hô hấp phụ",
+      "Kích thích, bồn chồn"
+    ],
+    "answer": 0,
+    "explain": "Tím môi, tím đầu chi là dấu hiệu muộn của thiếu oxy; các dấu hiệu sớm là kích thích/bồn chồn, nhịp tim nhanh, thở nhanh."
+  },
+  {
+    "id": "679-q37",
+    "text": "Câu 37: Vì sao ủ ấm người bệnh hạ thân nhiệt sau mổ cũng góp phần phòng chảy máu?",
+    "options": [
+      "Ủ ấm làm tăng HA nên thúc đẩy cầm máu tại vết mổ",
+      "Hạ thân nhiệt gây rối loạn đông máu, dễ chảy máu sau mổ",
+      "Ủ ấm làm tăng Hb nên bù được lượng máu đã mất",
+      "Hạ thân nhiệt làm giãn mạch ngoại vi, tăng lượng máu ra dẫn lưu"
+    ],
+    "answer": 1,
+    "explain": "Hạ thân nhiệt ức chế chức năng tiểu cầu và các enzyme đông máu, làm tăng nguy cơ chảy máu sau mổ."
+  },
+  {
+    "id": "679-q38",
+    "text": "Câu 38: Khi đo thời gian đổ đầy mao mạch (CRT) tại giường, giá trị bình thường là:",
+    "options": [
+      "≤ 7 giây",
+      "≤ 5 giây",
+      "≤ 3 giây",
+      "≤ 10 giây"
+    ],
+    "answer": 2,
+    "explain": "Thời gian đổ đầy mao mạch (CRT) bình thường là ≤ 3 giây."
+  },
+  {
+    "id": "679-q39",
+    "text": "Câu 39: Người bệnh thở NIV ngày 2, sống mũi đỏ do mặt nạ. Chẩn đoán điều dưỡng phù hợp nhất với vấn đề này là:",
+    "options": [
+      "Suy giảm trao đổi khí",
+      "Nguy cơ tổn thương do áp lực ở người lớn",
+      "Nguy cơ hít sặc",
+      "Thanh thải đường thở không hiệu quả"
+    ],
+    "answer": 1,
+    "explain": "Tỳ đè sống mũi khi thở NIV kéo dài dẫn đến chẩn đoán: Nguy cơ tổn thương do áp lực ở người lớn."
+  },
+  {
+    "id": "679-q40",
+    "text": "Câu 40: Theo WSACS 2013, tăng áp lực ổ bụng (IAH) khi áp lực ổ bụng:",
+    "options": [
+      "≥ 5 mmHg",
+      "≥ 20 mmHg",
+      "≥ 7 mmHg",
+      "≥ 12 mmHg"
+    ],
+    "answer": 3,
+    "explain": "Theo WSACS 2013, tăng áp lực ổ bụng (IAH) khi IAP ≥ 12 mmHg (ACS khi ≥ 20 mmHg kèm rối loạn cơ quan mới)."
+  },
+  {
+    "id": "679-q41",
+    "text": "Câu 41: Khi truyền KCl qua đường tĩnh mạch ngoại vi, tốc độ tối đa theo bài học là:",
+    "options": [
+      "30 mmol/giờ",
+      "20 mmol/giờ",
+      "10 mmol/giờ",
+      "40 mmol/giờ"
+    ],
+    "answer": 2,
+    "explain": "Tốc độ truyền KCl tối đa qua đường tĩnh mạch ngoại vi là 10 mmol/giờ (để tránh viêm tĩnh mạch và loạn nhịp)."
+  },
+  {
+    "id": "679-q42",
+    "text": "Câu 42: Trong gói phòng VAP, tư thế đầu cao được khuyến cáo là:",
+    "options": [
+      "0-10°",
+      "30-45°",
+      "60-90°",
+      "10-20°"
+    ],
+    "answer": 1,
+    "explain": "Trong gói dự phòng viêm phổi liên quan thở máy (VAP), khuyến cáo nâng đầu giường 30–45°."
+  },
+  {
+    "id": "679-q43",
+    "text": "Câu 43: Trước khi đặt mặt nạ có túi dự trữ cho người bệnh nguy kịch, điều dưỡng phải:",
+    "options": [
+      "Mở oxy 15 L/phút và để túi phồng trước khi đặt lên mặt",
+      "Chờ kết quả khí máu rồi mới đặt mặt nạ cho người bệnh",
+      "Mở oxy 5 L/phút và đặt mặt nạ rồi mới chỉnh lưu lượng",
+      "Làm ẩm oxy bằng bình làm ẩm rồi mới mở nguồn oxy"
+    ],
+    "answer": 0,
+    "explain": "Trước khi đặt mặt nạ túi dự trữ, phải mở oxy 15 L/phút và làm phồng túi dự trữ trước."
+  },
+  {
+    "id": "679-q44",
+    "text": "Câu 44: Khi nhận người bệnh từ phòng mổ về HSTC, cách bàn giao đúng là:",
+    "options": [
+      "Bàn giao ngoài hành lang để không làm phiền người bệnh khác",
+      "Nhận qua điện thoại, xem hồ sơ sau khi người bệnh đã ổn định",
+      "ISBAR tại giường, điều dưỡng nhắc lại mục tiêu HA, ngưỡng báo",
+      "Chỉ nhận thuốc và dịch truyền, phần còn lại đọc trong phiếu gây mê"
+    ],
+    "answer": 2,
+    "explain": "Bàn giao ISBAR ngay tại giường bệnh kèm nhắc lại mục tiêu HA và ngưỡng báo bác sĩ (read-back)."
+  },
+  {
+    "id": "679-q45",
+    "text": "Câu 45: Người bệnh sốc nhiễm khuẩn ngày 3: Na+ 136, Cl- 108, HCO3- 16 mmol/L, albumin 20 g/L. Phân tích nào đúng để điều dưỡng báo cáo?",
+    "options": [
+      "AG = 12, hiệu chỉnh 17: AG tăng bị che lấp, đề xuất đo lactat",
+      "AG = 12, không cần hiệu chỉnh: toan tăng Cl- do truyền NaCl 0,9%",
+      "AG = 12, hiệu chỉnh 7: AG thấp, không có toan, không cần báo cáo",
+      "AG = 28, hiệu chỉnh 33: nghĩ ngộ độc methanol, cần giữ mẫu máu"
+    ],
+    "answer": 0,
+    "explain": "AG = 136 - (108+16) = 12; AG hiệu chỉnh theo albumin 20 g/L = 12 + 0,25×(40-20) = 17 → AG tăng bị che lấp, đề xuất đo lactat."
+  },
+  {
+    "id": "679-q46",
+    "text": "Câu 46: Loại sốc nào người bệnh thường có da ấm ở giai đoạn đầu?",
+    "options": [
+      "Sốc tắc nghẽn",
+      "Sốc phân bố",
+      "Sốc giảm thể tích",
+      "Sốc tim"
+    ],
+    "answer": 1,
+    "explain": "Sốc phân bố (nhiễm khuẩn sớm, phản vệ, thần kinh) thường có giãn mạch ngoại vi gây da ấm ở giai đoạn đầu."
+  },
+  {
+    "id": "679-q47",
+    "text": "Câu 47: Điều dưỡng báo bác sĩ về thiểu niệu ở người bệnh sốc khi nước tiểu dưới ngưỡng:",
+    "options": [
+      "2 mL/kg/giờ",
+      "0,1 mL/kg/giờ",
+      "0,5 mL/kg/giờ",
+      "1 mL/kg/giờ"
+    ],
+    "answer": 2,
+    "explain": "Ngưỡng báo thiểu niệu ở người bệnh sốc là nước tiểu < 0,5 mL/kg/giờ."
+  },
+  {
+    "id": "679-q48",
+    "text": "Câu 48: Người bệnh nam 70 kg, ngày 1 sau mổ: nước tiểu 6 giờ qua 25-32 mL/giờ; creatinin 1,0 -> 1,4 mg/dL sau 36 giờ. Nhận định đúng của điều dưỡng theo KDIGO là:",
+    "options": [
+      "Chưa đạt vì ngưỡng là 20 mL/giờ và creatinin cần tăng gấp đôi",
+      "Đạt tiêu chí (ngưỡng 70 mL/giờ): tự truyền thêm dịch cho người bệnh",
+      "Đạt tiêu chí (ngưỡng 35 mL/giờ, creatinin tăng ≥ 0,3): báo bác sĩ",
+      "Chưa đạt vì nước tiểu phải dưới 0,3 mL/kg/giờ suốt 24 giờ"
+    ],
+    "answer": 2,
+    "explain": "Nam 70 kg → ngưỡng thiểu niệu là 0,5 × 70 = 35 mL/giờ (6 giờ qua đều < 35) và creatinin tăng 0,4 ≥ 0,3 mg/dL → đạt tiêu chí AKI theo KDIGO."
+  },
+  {
+    "id": "679-q49",
+    "text": "Câu 49: Người bệnh COPD đang thở oxy, SpO2 96% (đích 88-92%). Can thiệp đúng của điều dưỡng là:",
+    "options": [
+      "Giữ nguyên lưu lượng vì SpO2 96% an toàn cho mọi người bệnh",
+      "Đổi sang mặt nạ túi dự trữ để ổn định FiO2",
+      "Giảm oxy từng bước theo đích, không ngừng đột ngột",
+      "Ngừng oxy ngay để tránh tăng CO2 cho người bệnh"
+    ],
+    "answer": 2,
+    "explain": "Khi SpO₂ vượt đích (96% so với đích 88–92%) ở COPD, giảm oxy từng bước về đích, không ngừng đột ngột."
+  },
+  {
+    "id": "679-q50",
+    "text": "Câu 50: Rung nhĩ sau mổ tim gặp nhiều nhất vào thời điểm:",
+    "options": [
+      "Giờ đầu sau mổ",
+      "Ngày 2-4",
+      "Sau 2 tuần",
+      "Ngày 7-10"
+    ],
+    "answer": 1,
+    "explain": "Rung nhĩ sau phẫu thuật tim (POAF) xảy ra phổ biến nhất vào ngày hậu phẫu thứ 2–4."
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "de-550",
+    "code": "Đề 550",
+    "title": "Chăm sóc sức khỏe cộng đồng & Tâm thần",
+    "subject": "Cộng đồng & Tâm thần",
+    "file": "data/de_550.json",
+    "count": 50
+  },
+  {
+    "id": "de-679",
+    "code": "Đề 679",
+    "title": "Chăm sóc hồi sức tích cực người lớn",
+    "subject": "Hồi sức tích cực",
+    "file": "data/de_679.json",
+    "count": 50
+  }
+]

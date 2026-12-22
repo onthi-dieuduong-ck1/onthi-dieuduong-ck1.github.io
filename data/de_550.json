@@ -1,0 +1,602 @@
+[
+  {
+    "id": "550-q1",
+    "text": "Câu 1: Một thành phố ghi nhận số ca nhập viện vì bệnh hô hấp tăng đột biến. Nhóm đã tổng hợp chỉ số AQI, số liệu nhập viện, khảo sát người dân và xác định ô nhiễm không khí là vấn đề hàng đầu. Theo quy trình 5 bước, việc tiếp theo cần làm là gì?",
+    "options": [
+      "Phân tích chuyên sâu nguyên nhân gốc rễ (giao thông, xây dựng...) bằng sơ đồ xương cá hoặc cây vấn đề.",
+      "Quay lại thu thập thêm thông tin vì chưa đủ dữ liệu để kết luận.",
+      "Triển khai ngay chương trình trồng cây xanh mà không cần phân tích.",
+      "Truyền thông kêu gọi hành động ngay khi chưa phân tích nguyên nhân."
+    ],
+    "answer": 0,
+    "explain": "Sau khi đã thu thập thông tin và xác định vấn đề hàng đầu, bước tiếp theo là phân tích chuyên sâu nguyên nhân gốc rễ (cây vấn đề / sơ đồ xương cá)."
+  },
+  {
+    "id": "550-q2",
+    "text": "Câu 2: Thang đánh giá CAM (Confusion Assessment Method) được sử dụng để phát hiện hội chứng nào?",
+    "options": [
+      "Hội chứng sảng (Delirium).",
+      "Trầm cảm nặng ở người cao tuổi.",
+      "Sa sút trí tuệ Alzheimer.",
+      "Hội chứng cai rượu cấp tính."
+    ],
+    "answer": 0,
+    "explain": "CAM (Confusion Assessment Method) là thang sàng lọc chuẩn để phát hiện hội chứng sảng (Delirium)."
+  },
+  {
+    "id": "550-q3",
+    "text": "Câu 3: Một người bệnh nam (32 tuổi) được đưa vào khoa cấp cứu tâm thần trong tình trạng kích động mạnh, la hét, đập phá đồ đạc và đe dọa tấn công nhân viên y tế do có hoang tưởng bị hại. Điều dưỡng trực phòng đã áp dụng các biện pháp giao tiếp xoa dịu nhưng không hiệu quả, người bệnh lao về phía cửa kính. Trong tình huống này, hành động xử trí đúng đắn nhất của điều dưỡng theo chuẩn an toàn và pháp lý là gì?",
+    "options": [
+      "Cố định người bệnh liên tục đến hết ca trực mà không cần đánh giá lại.",
+      "Gọi ê-kíp hỗ trợ, áp dụng biện pháp cố định/cách ly tạm thời theo y lệnh để bảo đảm an toàn, đồng thời báo bác sĩ xử trí thuốc cắt cơn.",
+      "Tự tiêm thuốc an thần theo kinh nghiệm khi chưa có y lệnh để cắt cơn nhanh.",
+      "Tiếp tục một mình thuyết phục bằng lời, chưa gọi hỗ trợ vì cố định là biện pháp cuối cùng."
+    ],
+    "answer": 1,
+    "explain": "Khi giao tiếp xoa dịu thất bại và người bệnh gây nguy hiểm trực tiếp, cần gọi ê-kíp hỗ trợ, cố định/cách ly tạm thời theo y lệnh và báo bác sĩ xử trí thuốc."
+  },
+  {
+    "id": "550-q4",
+    "text": "Câu 4: Trong cấu trúc chẩn đoán điều dưỡng theo PES, chữ cái “P” đại diện cho thành phần nào?",
+    "options": [
+      "Kế hoạch can thiệp (Plan).",
+      "Biểu hiện lâm sàng (Signs).",
+      "Vấn đề / Nhãn chẩn đoán điều dưỡng (Problem).",
+      "Nguyên nhân (Pathology)."
+    ],
+    "answer": 2,
+    "explain": "Trong cấu trúc PES: P = Problem (vấn đề/nhãn chẩn đoán), E = Etiology (nguyên nhân), S = Signs/Symptoms (biểu hiện)."
+  },
+  {
+    "id": "550-q5",
+    "text": "Câu 5: Theo phân loại triệu chứng của tâm thần phân liệt, nhóm triệu chứng nào sau đây thuộc nhóm triệu chứng cốt lõi \"dương tính\"?",
+    "options": [
+      "Cùn mòn cảm xúc và thu mình.",
+      "Giảm chú ý và giảm trí nhớ làm việc.",
+      "Mất ý chí và nghèo nàn ngôn ngữ",
+      "Hoang tưởng và ảo giác."
+    ],
+    "answer": 3,
+    "explain": "Triệu chứng dương tính của tâm thần phân liệt gồm hoang tưởng, ảo giác, rối loạn ngôn ngữ và hành vi."
+  },
+  {
+    "id": "550-q6",
+    "text": "Câu 6: Trong 4 nhóm vấn đề sức khỏe cộng đồng, “kháng kháng sinh” được xếp vào nhóm nào?",
+    "options": [
+      "Bệnh truyền nhiễm.",
+      "Bệnh không lây nhiễm.",
+      "Vấn đề mới nổi và tái nổi.",
+      "Yếu tố nguy cơ môi trường - xã hội - hành vi."
+    ],
+    "answer": 2,
+    "explain": "Kháng kháng sinh được xếp vào nhóm vấn đề sức khỏe mới nổi và tái nổi."
+  },
+  {
+    "id": "550-q7",
+    "text": "Câu 7: Ở bước “Phân tích chuyên sâu”, mô hình dịch tễ học phân tích vấn đề theo các yếu tố nào?",
+    "options": [
+      "Kiến thức - Thái độ - Thực hành.",
+      "Nguồn lực - Hoạt động - Sản phẩm.",
+      "Tần suất - Mức độ nghiêm trọng - Chi phí.",
+      "Con người - Địa điểm - Thời gian."
+    ],
+    "answer": 3,
+    "explain": "Dịch tễ học mô tả phân tích vấn đề theo 3 yếu tố: Con người (Person) – Địa điểm (Place) – Thời gian (Time)."
+  },
+  {
+    "id": "550-q8",
+    "text": "Câu 8: Tại sao phần nguyên nhân (E - Etiology) trong chẩn đoán điều dưỡng PES phải là những yếu tố mà điều dưỡng có thể can thiệp được?",
+    "options": [
+      "Vì phần nguyên nhân chỉ cần ghi lại triệu chứng mà người bệnh than phiền.",
+      "Vì phần nguyên nhân giúp xác định thời gian nằm viện dự kiến của người bệnh.",
+      "Vì nguyên nhân phải trùng với bệnh danh y khoa để thống nhất với chẩn đoán của bác sĩ.",
+      "Vì chẩn đoán điều dưỡng nhằm định hướng trực tiếp cho các can thiệp chăm sóc mà điều dưỡng thực hiện được."
+    ],
+    "answer": 3,
+    "explain": "Chẩn đoán điều dưỡng định hướng trực tiếp các can thiệp chăm sóc độc lập và phối hợp của điều dưỡng."
+  },
+  {
+    "id": "550-q9",
+    "text": "Câu 9: Nam, 50 tuổi, nghiện rượu nhiều năm, nhập viện trong tình trạng lơ mơ, đường huyết mao mạch 2,8 mmol/L, bác sĩ có y lệnh truyền glucose. Thứ tự xử trí ĐÚNG của điều dưỡng là gì?",
+    "options": [
+      "Cho uống rượu giảm dần để tránh hội chứng cai rồi mới truyền glucose.",
+      "Truyền glucose ưu trương ngay, bổ sung thiamine sau khi người bệnh tỉnh.",
+      "Tiêm thiamine (vitamin B1) trước, sau đó mới truyền glucose để phòng bệnh não Wernicke.",
+      "Tiêm benzodiazepin liều cao trước để phòng co giật rồi truyền glucose."
+    ],
+    "answer": 2,
+    "explain": "Ở người nghiện rượu, luôn tiêm thiamine (vitamin B1) trước khi truyền glucose để phòng ngừa bệnh não Wernicke."
+  },
+  {
+    "id": "550-q10",
+    "text": "Câu 10: Khi phân tích một vấn đề sức khỏe cộng đồng bằng “Cây vấn đề” (Problem Tree), mô tả nào sau đây là ĐÚNG?",
+    "options": [
+      "Rễ cây là vấn đề cốt lõi, thân cây là hậu quả, tán lá là nguyên nhân gốc rễ.",
+      "Rễ cây là nguồn lực, thân cây là hoạt động, tán lá là kết quả đầu ra.",
+      "Rễ cây là nguyên nhân gốc rễ, thân cây là vấn đề cốt lõi, tán lá là hậu quả, tác động.",
+      "Rễ cây là hậu quả, thân cây là nguyên nhân, tán lá là giải pháp can thiệp."
+    ],
+    "answer": 2,
+    "explain": "Cây vấn đề: rễ cây là nguyên nhân gốc rễ, thân cây là vấn đề cốt lõi, tán lá là hậu quả/tác động."
+  },
+  {
+    "id": "550-q11",
+    "text": "Câu 11: Trạm y tế chấm điểm (thang 10) bốn vấn đề sức khỏe theo mức độ phổ biến (PB) và mức độ nghiêm trọng (NT): vấn đề 1 (PB 3; NT 9), vấn đề 2 (PB 8; NT 7), vấn đề 3 (PB 9; NT 2), vấn đề 4 (PB 2; NT 3). Theo ma trận ưu tiên, vấn đề nào thường được ưu tiên hàng đầu?",
+    "options": [
+      "Vấn đề 2.",
+      "Vấn đề 3.",
+      "Vấn đề 4.",
+      "Vấn đề 1."
+    ],
+    "answer": 0,
+    "explain": "Theo ma trận ưu tiên, Vấn đề 2 có tổng điểm (8+7=15) và tích điểm (8×7=56) đều cao nhất."
+  },
+  {
+    "id": "550-q12",
+    "text": "Câu 12: Công cụ sàng lọc nào được sử dụng để đánh giá nguy cơ và phân tầng ý tưởng, hành vi tự sát tại giường bệnh?",
+    "options": [
+      "GAD-7 (Generalized Anxiety Disorder-7).",
+      "PHQ-9 (Patient Health Questionnaire-9).",
+      "MMSE (Mini-Mental State Examination).",
+      "C-SSRS (Columbia-Suicide Severity Rating Scale)."
+    ],
+    "answer": 3,
+    "explain": "C-SSRS (Columbia-Suicide Severity Rating Scale) là công cụ chuyên biệt sàng lọc và phân tầng nguy cơ tự sát."
+  },
+  {
+    "id": "550-q13",
+    "text": "Câu 13: Trong mô hình logic (Logic Model), thành phần “Outputs” là gì?",
+    "options": [
+      "Nguồn lực đầu vào.",
+      "Sản phẩm trực tiếp của hoạt động.",
+      "Kết quả ngắn và trung hạn.",
+      "Tác động dài hạn."
+    ],
+    "answer": 1,
+    "explain": "Trong Logic Model, Outputs là sản phẩm/đầu ra trực tiếp của các hoạt động (như số buổi truyền thông, số người được sàng lọc)."
+  },
+  {
+    "id": "550-q14",
+    "text": "Câu 14: Phân biệt cốt lõi giữa \"Ảo giác\" và \"Ảo tưởng\" là gì?",
+    "options": [
+      "Ảo giác là niềm tin sai lầm không lay chuyển, còn ảo tưởng là rối loạn tri giác.",
+      "Ảo giác KHÔNG có kích thích thật từ môi trường, còn ảo tưởng CÓ kích thích thật nhưng nhận nhầm.",
+      "Ảo giác chỉ xảy ra ở thính giác, còn ảo tưởng chỉ xảy ra ở thị giác.",
+      "Ảo giác CÓ kích thích thật nhưng nhận nhầm, còn ảo tưởng KHÔNG có kích thích thật."
+    ],
+    "answer": 1,
+    "explain": "Ảo giác xảy ra khi không có kích thích thật; ảo tưởng là nhận nhầm khi có kích thích thật từ môi trường."
+  },
+  {
+    "id": "550-q15",
+    "text": "Câu 15: Nam, 40 tuổi, tâm thần phân liệt mạn tính, đang điều trị clozapin liều cao. Đã 4 ngày người bệnh không đại tiện, không than đau do giảm cảm giác đau; chiều nay bụng chướng căng, buồn nôn, không trung tiện được. Điều dưỡng cần nhận định tình trạng này và xử trí như thế nào?",
+    "options": [
+      "Nghĩ đến giãn đại tràng/liệt ruột do thuốc (hội chứng Ogilvie) có nguy cơ thủng ruột; khám bụng, báo bác sĩ ngay, không tự cho thuốc xổ kích thích.",
+      "Táo bón thông thường do ít vận động; cho uống thêm nước ấm, ăn nhiều rau và theo dõi tiếp.",
+      "Cho người bệnh đi lại nhiều quanh hành lang để kích thích nhu động ruột trước khi báo bác sĩ.",
+      "Tác dụng phụ nhẹ của thuốc; cho dùng thuốc xổ kích thích mạnh tại giường rồi theo dõi."
+    ],
+    "answer": 0,
+    "explain": "Clozapin có tác dụng kháng cholinergic mạnh dễ gây liệt ruột/hội chứng Ogilvie có nguy cơ thủng ruột; không tự ý cho thuốc xổ kích thích."
+  },
+  {
+    "id": "550-q16",
+    "text": "Câu 16: Vai trò “Giám sát sức khỏe cộng đồng” của y tế công cộng bao gồm hoạt động nào sau đây?",
+    "options": [
+      "Thu thập - phân tích - chia sẻ dữ liệu bệnh tật và yếu tố nguy cơ.",
+      "Soạn thảo luật phòng chống tác hại của thuốc lá.",
+      "Đào tạo nhân lực y tế và chuẩn hóa quy trình chuyên môn.",
+      "Ứng phó thiên tai và các thảm họa y tế khẩn cấp."
+    ],
+    "answer": 0,
+    "explain": "Giám sát sức khỏe cộng đồng gồm thu thập, phân tích và chia sẻ dữ liệu bệnh tật cùng yếu tố nguy cơ."
+  },
+  {
+    "id": "550-q17",
+    "text": "Câu 17: Theo hướng dẫn cho người châu Á, ngưỡng chẩn đoán vòng eo nào được xem là tiêu chí của hội chứng chuyển hóa ở nữ giới?",
+    "options": [
+      "≥ 75 cm.",
+      "≥ 90 cm.",
+      "≥ 85 cm.",
+      "≥ 80 cm."
+    ],
+    "answer": 3,
+    "explain": "Ngưỡng vòng eo chẩn đoán hội chứng chuyển hóa ở người châu Á: nam ≥ 90 cm, nữ ≥ 80 cm."
+  },
+  {
+    "id": "550-q18",
+    "text": "Câu 18: Vì sao khi người bệnh đi lại không yên sau khi tăng liều thuốc chống loạn thần, điều dưỡng cần phân biệt bồn chồn do thuốc với lo âu?",
+    "options": [
+      "Vì bồn chồn do thuốc luôn kèm sốt cao và phải lọc máu cấp cứu ngay.",
+      "Vì hai tình trạng có hướng xử trí ngược nhau; tiêm thêm thuốc chống loạn thần sẽ làm bồn chồn nặng hơn.",
+      "Vì lo âu chỉ gặp ở người cao tuổi, không gặp ở người bệnh tâm thần phân liệt.",
+      "Vì bồn chồn do thuốc là triệu chứng âm tính nên không cần báo bác sĩ."
+    ],
+    "answer": 1,
+    "explain": "Cần phân biệt bồn chồn do thuốc (akathisia) với lo âu vì tăng thêm thuốc chống loạn thần sẽ làm akathisia nặng hơn."
+  },
+  {
+    "id": "550-q19",
+    "text": "Câu 19: Lý thuyết thay đổi (Theory of Change) được sử dụng trong lập kế hoạch can thiệp nhằm mục đích gì?",
+    "options": [
+      "Mô tả cách thức và lý do can thiệp tạo ra thay đổi, liên kết hoạt động với kết quả qua các giả định.",
+      "Thể hiện tiến độ các hoạt động trên trục thời gian.",
+      "Phân công trách nhiệm cho từng thành viên theo mô hình RACI.",
+      "Liệt kê chi tiết chi phí của từng hoạt động theo tháng."
+    ],
+    "answer": 0,
+    "explain": "Lý thuyết thay đổi (Theory of Change) giải thích cách thức và giả định giúp hoạt động dẫn tới kết quả mong muốn."
+  },
+  {
+    "id": "550-q20",
+    "text": "Câu 20: Sau can thiệp, tỷ lệ người trưởng thành hút thuốc lá tại phường giảm rõ rệt. Theo chuỗi chỉ số M&E, đây là loại chỉ số nào?",
+    "options": [
+      "Output (Sản phẩm) - số tờ rơi đã phát ra.",
+      "Outcome (Kết quả) - thay đổi hành vi, giảm yếu tố nguy cơ.",
+      "Process (Quá trình) - số buổi truyền thông đã tổ chức.",
+      "Input (Đầu vào) - nguồn lực đã huy động."
+    ],
+    "answer": 1,
+    "explain": "Tỷ lệ hút thuốc giảm là sự thay đổi hành vi/giảm yếu tố nguy cơ, thuộc chỉ số Outcome (Kết quả)."
+  },
+  {
+    "id": "550-q21",
+    "text": "Câu 21: Khi lập kế hoạch tầm soát tăng huyết áp, Chủ tịch UBND xã có quyền quyết định ngân sách nhưng ít quan tâm đến chương trình. Theo ma trận quyền lực - quan tâm, chiến lược phù hợp với bên liên quan này là gì?",
+    "options": [
+      "Xem là đối tác chiến lược, giao toàn quyền điều hành chương trình.",
+      "Chỉ giữ thông tin, không cần liên hệ trong suốt quá trình triển khai.",
+      "Chỉ cần hỗ trợ vì đây là nhóm quyền lực thấp, quan tâm cao.",
+      "Cần vận động: cung cấp số liệu, mời tham dự hội thảo tham vấn để tăng mức quan tâm."
+    ],
+    "answer": 3,
+    "explain": "Nhóm quyền lực cao nhưng quan tâm thấp cần được vận động, cung cấp số liệu và tham vấn để tăng mức độ ủng hộ."
+  },
+  {
+    "id": "550-q22",
+    "text": "Câu 22: Theo định nghĩa của Tổ chức Y tế Thế giới (WHO, 2022) về sức khỏe tâm thần, thành tố nào sau đây phản ánh \"năng lực ứng phó\" của cá nhân?",
+    "options": [
+      "Đóng góp tích cực cho cộng đồng.",
+      "Đương đầu với căng thẳng cuộc sống.",
+      "Học tập và làm việc hiệu quả.",
+      "Nhận ra khả năng của bản thân."
+    ],
+    "answer": 1,
+    "explain": "Năng lực ứng phó tương ứng với việc đương đầu được với những căng thẳng bình thường trong cuộc sống."
+  },
+  {
+    "id": "550-q23",
+    "text": "Câu 23: Đối tượng mà y tế cộng đồng (community health) hướng đến là:",
+    "options": [
+      "Các nhóm dân cư cụ thể theo địa bàn.",
+      "Người bệnh đang điều trị nội trú tại bệnh viện.",
+      "Đội ngũ nhân viên y tế của trạm y tế xã/phường.",
+      "Toàn dân trên quy mô quốc gia hoặc khu vực lớn."
+    ],
+    "answer": 0,
+    "explain": "Y tế cộng đồng (community health) tập trung vào các nhóm dân cư cụ thể theo địa bàn."
+  },
+  {
+    "id": "550-q24",
+    "text": "Câu 24: Trong một ca lâm sàng người bệnh trầm cảm có ý tưởng tự sát (PHQ-9 = 22), khi sắp xếp các chẩn đoán điều dưỡng vào bảng kế hoạch theo thứ tự ưu tiên, chẩn đoán nào phải được đặt ở vị trí hàng đầu tiên?",
+    "options": [
+      "Nguy cơ tự sát liên quan đến trầm cảm nặng và mất mát gần đây.",
+      "Rối loạn giấc ngủ ban đêm.",
+      "Suy giảm tương tác xã hội với mọi người xung quanh.",
+      "Thiếu kiến thức của gia đình về bệnh lý."
+    ],
+    "answer": 0,
+    "explain": "An toàn tính mạng luôn đặt lên hàng đầu: nguy cơ tự sát là chẩn đoán ưu tiên số 1."
+  },
+  {
+    "id": "550-q25",
+    "text": "Câu 25: Khi người bệnh nói rằng \"có hàng xóm đang gắn camera theo dõi tôi\", kỹ thuật giao tiếp trị liệu NÊN LÀM của điều dưỡng là gì?",
+    "options": [
+      "\"Đúng rồi đấy, để tôi gọi bảo vệ lên kiểm tra ngay cái camera nhà hàng xóm hộ anh.\"",
+      "\"Tôi không thấy điều đó, nhưng tôi tin là anh đang rất lo lắng. Kể tôi nghe thêm đi.\"",
+      "Im lặng bỏ đi ngay lập tức để tránh phải nghe những câu chuyện vô lý.",
+      "\"Làm gì có chuyện đó, anh hoàn toàn tưởng tượng ra thôi, đừng có nói nhảm nữa.\""
+    ],
+    "answer": 1,
+    "explain": "Không củng cố hoang tưởng, không tranh cãi; công nhận cảm xúc lo lắng của người bệnh và khuyến khích chia sẻ."
+  },
+  {
+    "id": "550-q26",
+    "text": "Câu 26: Sự khác biệt cốt lõi giữa 'Khí sắc' (Mood) và 'Cảm xúc' (Affect) trong thành phần số 3 của MSE là gì?",
+    "options": [
+      "Khí sắc là trải nghiệm chủ quan kéo dài, còn cảm xúc là biểu hiện khách quan do quan sát.",
+      "Khí sắc là biểu hiện khách quan do quan sát, còn cảm xúc là trải nghiệm chủ quan kéo dài.",
+      "Hai thuật ngữ đồng nghĩa nên chỉ cần ghi chung một mục trong MSE.",
+      "Khí sắc được đánh giá qua lời kể của người nhà, còn cảm xúc được đánh giá bằng thang PHQ-9."
+    ],
+    "answer": 0,
+    "explain": "Khí sắc (Mood) là trải nghiệm chủ quan kéo dài; Cảm xúc (Affect) là biểu hiện khách quan quan sát được."
+  },
+  {
+    "id": "550-q27",
+    "text": "Câu 27: Phát biểu nào sau đây thể hiện ĐÚNG mối quan hệ bổ trợ giữa y tế công cộng và y tế cộng đồng?",
+    "options": [
+      "Y tế công cộng chỉ làm nghiên cứu khoa học; y tế cộng đồng chỉ khám và điều trị bệnh.",
+      "Y tế công cộng đặt nền móng về chính sách, hệ thống, giám sát; y tế cộng đồng là “bàn tay” thực thi ở tuyến đầu.",
+      "Hai lĩnh vực hoạt động độc lập, không cần phối hợp vì có đối tượng hoàn toàn khác nhau.",
+      "Y tế cộng đồng xây dựng luật và tiêu chuẩn; y tế công cộng triển khai can thiệp tại từng địa phương."
+    ],
+    "answer": 1,
+    "explain": "Y tế công cộng xây dựng chính sách/giám sát vĩ mô; y tế cộng đồng thực thi trực tiếp tại tuyến đầu."
+  },
+  {
+    "id": "550-q28",
+    "text": "Câu 28: Trọng tâm (điểm mạnh) của y tế công cộng được nhấn mạnh trong bài giảng là gì?",
+    "options": [
+      "Phòng bệnh hơn chữa bệnh.",
+      "Phục hồi chức năng sau khi xuất viện.",
+      "Chăm sóc cá thể hóa cho từng người bệnh.",
+      "Điều trị chuyên sâu tại tuyến trung ương."
+    ],
+    "answer": 0,
+    "explain": "Trọng tâm xuyên suốt của y tế công cộng là dự phòng: phòng bệnh hơn chữa bệnh."
+  },
+  {
+    "id": "550-q29",
+    "text": "Câu 29: Trong khung RE-AIM, chữ “M” (Maintenance) dùng để đánh giá nội dung nào?",
+    "options": [
+      "Kết quả có được giữ vững lâu dài hay không.",
+      "Ai và bao nhiêu người được hưởng lợi.",
+      "Tổ chức/địa phương có áp dụng can thiệp hay không.",
+      "Can thiệp có được triển khai đúng kế hoạch hay không."
+    ],
+    "answer": 0,
+    "explain": "Trong khung RE-AIM, chữ M (Maintenance) đánh giá mức độ duy trì kết quả lâu dài theo thời gian."
+  },
+  {
+    "id": "550-q30",
+    "text": "Câu 30: Tại sao việc cố định người bệnh tâm thần bắt buộc phải là biện pháp cuối cùng và có thời hạn nghiêm ngặt?",
+    "options": [
+      "Vì cố định làm mất tác dụng của thuốc an thần đã dùng trước đó.",
+      "Vì cố định có thể gây biến chứng tử vong như ngạt, huyết khối tĩnh mạch, tổn thương thần kinh - mạch và sang chấn tâm lý.",
+      "Vì cố định chỉ được thực hiện khi người nhà người bệnh ký giấy đồng ý.",
+      "Vì cố định luôn gây hội chứng sảng ở mọi người bệnh tâm thần."
+    ],
+    "answer": 1,
+    "explain": "Cố định cơ học mang nguy cơ biến chứng nghiêm trọng (ngạt, huyết khối, tổn thương mạch–thần kinh, sang chấn tâm lý)."
+  },
+  {
+    "id": "550-q31",
+    "text": "Câu 31: Điểm đặc thù của y tế cộng đồng so với y tế công cộng là gì?",
+    "options": [
+      "Tập trung vào nhóm dân cư cụ thể và đòi hỏi sự tham gia của chính cộng đồng trong thiết kế, thực hiện chương trình.",
+      "Hoạt động theo quy trình quốc gia cố định, không điều chỉnh theo điều kiện địa phương.",
+      "Nhắm đến toàn bộ dân số và thực hiện chủ yếu bằng ban hành luật, tiêu chuẩn quốc gia.",
+      "Chỉ do nhân viên y tế thực hiện, không cần sự phối hợp với chính quyền và đoàn thể."
+    ],
+    "answer": 0,
+    "explain": "Y tế cộng đồng tập trung vào nhóm dân cư cụ thể và cần sự tham gia chủ động của chính cộng đồng."
+  },
+  {
+    "id": "550-q32",
+    "text": "Câu 32: Trong chuỗi chỉ số theo dõi - đánh giá (M&E), chỉ số “số người được sàng lọc” thuộc loại chỉ số nào?",
+    "options": [
+      "Process (Quá trình).",
+      "Outcome (Kết quả).",
+      "Impact (Tác động).",
+      "Output (Sản phẩm)."
+    ],
+    "answer": 3,
+    "explain": "Số người được sàng lọc là sản phẩm trực tiếp đo lường ngay sau hoạt động, thuộc chỉ số Output."
+  },
+  {
+    "id": "550-q33",
+    "text": "Câu 33: Trong quy trình 5 bước xác định vấn đề sức khỏe cộng đồng, công cụ được sử dụng ở bước “Ưu tiên hóa vấn đề” là:",
+    "options": [
+      "Ma trận ưu tiên dựa trên 2 trục: mức độ phổ biến và mức độ nghiêm trọng.",
+      "Sơ đồ xương cá (Ishikawa) để tìm nguyên nhân gốc rễ.",
+      "Cây vấn đề để trình bày quan hệ nhân - quả.",
+      "Biểu đồ Gantt để thể hiện tiến độ triển khai."
+    ],
+    "answer": 0,
+    "explain": "Ưu tiên hóa vấn đề sử dụng ma trận 2 trục: mức độ phổ biến và mức độ nghiêm trọng."
+  },
+  {
+    "id": "550-q34",
+    "text": "Câu 34: Vì sao xác định vấn đề sức khỏe cộng đồng được xem là bước quan trọng nhất khi lập kế hoạch?",
+    "options": [
+      "Vì đây là bước duy nhất cần sự tham gia của chính quyền địa phương.",
+      "Vì đây là bước bắt buộc để được cấp kinh phí bảo hiểm y tế.",
+      "Vì đây là bước nền tảng, giúp tập trung nguồn lực vào vấn đề ưu tiên, tránh phân tán và lãng phí.",
+      "Vì sau bước này không cần theo dõi và đánh giá kết quả can thiệp nữa."
+    ],
+    "answer": 2,
+    "explain": "Xác định đúng vấn đề giúp tập trung nguồn lực vào ưu tiên, tránh phân tán và lãng phí."
+  },
+  {
+    "id": "550-q35",
+    "text": "Câu 35: Trong nguyên tắc viết mục tiêu SMART, chữ “T” có nghĩa là gì?",
+    "options": [
+      "Target - Có đối tượng đích.",
+      "Testable - Kiểm định được.",
+      "Trustworthy - Đáng tin cậy.",
+      "Time-bound - Có thời hạn."
+    ],
+    "answer": 3,
+    "explain": "Trong SMART: S = Specific, M = Measurable, A = Achievable, R = Relevant, T = Time-bound (Có thời hạn)."
+  },
+  {
+    "id": "550-q36",
+    "text": "Câu 36: Một xã vùng dân tộc thiểu số có số ca sốt xuất huyết tăng vào mùa mưa. Với vai trò y tế cộng đồng, hoạt động nào của điều dưỡng trạm y tế là phù hợp nhất để ngăn ngừa bệnh?",
+    "options": [
+      "Huy động cộng tác viên y tế, đoàn thể địa phương tổ chức chiến dịch vệ sinh môi trường kết hợp giáo dục sức khỏe bằng ngôn ngữ địa phương.",
+      "Chuyển toàn bộ người dân nghi sốt xuất huyết lên bệnh viện tỉnh để điều trị tập trung.",
+      "Chờ Bộ Y tế ban hành chương trình quốc gia mới rồi mới bắt đầu triển khai hoạt động.",
+      "Soạn thảo dự thảo luật phòng chống dịch bệnh mới để trình cơ quan lập pháp."
+    ],
+    "answer": 0,
+    "explain": "Huy động cộng tác viên, đoàn thể địa phương và giáo dục sức khỏe bằng ngôn ngữ bản địa là cách tiếp cận cộng đồng hiệu quả nhất."
+  },
+  {
+    "id": "550-q37",
+    "text": "Câu 37: Vai trò “Công bằng và đạo đức trong y tế” của y tế công cộng được thể hiện rõ nhất khi nào?",
+    "options": [
+      "Khi chỉ triển khai dịch vụ y tế tại khu vực đô thị để bảo đảm hiệu quả chi phí.",
+      "Khi ưu tiên phân bổ toàn bộ nguồn lực cho nhóm dân cư có khả năng chi trả cao.",
+      "Khi cân bằng giữa lợi ích cộng đồng và quyền cá nhân trong các biện pháp bắt buộc như tiêm chủng, cách ly.",
+      "Khi để mỗi cá nhân tự quyết định hoàn toàn việc tuân thủ các biện pháp phòng dịch."
+    ],
+    "answer": 2,
+    "explain": "Công bằng và đạo đức thể hiện rõ khi cân bằng lợi ích sức khỏe cộng đồng với quyền cá nhân."
+  },
+  {
+    "id": "550-q38",
+    "text": "Câu 38: Theo Charles-Edward A. Winslow (1920), y tế công cộng được định nghĩa là:",
+    "options": [
+      "Nghệ thuật chăm sóc người bệnh tại nhà dựa trên sự hỗ trợ của gia đình và người thân.",
+      "Khoa học chẩn đoán và điều trị bệnh tật cho từng cá nhân tại các cơ sở khám chữa bệnh.",
+      "Khoa học và nghệ thuật phòng ngừa bệnh tật, kéo dài tuổi thọ và nâng cao sức khỏe thông qua những nỗ lực có tổ chức của xã hội.",
+      "Hệ thống tổ chức khám chữa bệnh và chi trả bảo hiểm y tế do Nhà nước quản lý."
+    ],
+    "answer": 2,
+    "explain": "Định nghĩa cổ điển của Winslow (1920): khoa học và nghệ thuật phòng bệnh, kéo dài tuổi thọ và nâng cao sức khỏe qua nỗ lực có tổ chức của xã hội."
+  },
+  {
+    "id": "550-q39",
+    "text": "Câu 39: Khi ghi chép kết quả đánh giá hành vi của người bệnh trong biên bản Khám trạng thái tâm thần (MSE), điều dưỡng cần tuân thủ nguyên tắc nào?",
+    "options": [
+      "Ghi kết luận ngắn gọn như “người bệnh kích động, khó chịu” để tiết kiệm thời gian.",
+      "Dùng thuật ngữ tâm thần học thay cho lời nói nguyên văn của người bệnh.",
+      "Chỉ ghi chép khi người bệnh hợp tác trả lời đầy đủ các câu hỏi.",
+      "Mô tả hành vi cụ thể quan sát được, trích nguyên văn lời người bệnh thay vì dán nhãn chủ quan."
+    ],
+    "answer": 3,
+    "explain": "Ghi chép MSE cần khách quan: mô tả hành vi cụ thể quan sát được và trích nguyên văn lời người bệnh."
+  },
+  {
+    "id": "550-q40",
+    "text": "Câu 40: Trạm y tế xây dựng kế hoạch phòng chống tăng huyết áp. Mục tiêu nào sau đây được viết ĐÚNG theo nguyên tắc SMART?",
+    "options": [
+      "Giảm tỷ lệ tăng huyết áp trong cộng đồng càng nhiều càng tốt.",
+      "Đến tháng 12/2027, 70% người từ 40 tuổi trở lên tại xã được đo huyết áp ít nhất 1 lần/năm.",
+      "Bảo đảm không còn người dân nào bị tăng huyết áp trong xã.",
+      "Nâng cao nhận thức của người dân về bệnh tăng huyết áp."
+    ],
+    "answer": 1,
+    "explain": "Mục tiêu SMART cần đủ cụ thể, đo lường được (70%, ≥ 1 lần/năm), khả thi và có mốc thời gian (đến tháng 12/2027)."
+  },
+  {
+    "id": "550-q41",
+    "text": "Câu 41: Bảng kiểm Broset (BVC) gồm 6 dấu hiệu, được dùng để dự báo nguy cơ nào ở người bệnh tâm thần?",
+    "options": [
+      "Nguy cơ té ngã.",
+      "Nguy cơ hành vi bạo lực.",
+      "Nguy cơ trốn viện.",
+      "Nguy cơ tự sát."
+    ],
+    "answer": 1,
+    "explain": "Bảng kiểm Broset (BVC) gồm 6 dấu hiệu dùng để dự báo nguy cơ hành vi bạo lực trong 24 giờ tới."
+  },
+  {
+    "id": "550-q42",
+    "text": "Câu 42: Điểm số từ bảng kiểm Broset (BVC) từ mấy điểm trở lên được đánh giá là có nguy cơ cao xảy ra bạo lực trong 24 giờ tới?",
+    "options": [
+      "≥ 4 điểm",
+      "≥ 3 điểm",
+      "≥ 1 điểm",
+      "≥ 2 điểm"
+    ],
+    "answer": 1,
+    "explain": "Phân tầng BVC chuẩn: 0 điểm = nguy cơ thấp; 1–2 điểm = trung bình; ≥ 3 điểm = nguy cơ cao/rất cao."
+  },
+  {
+    "id": "550-q43",
+    "text": "Câu 43: Tại sao việc ghi chép lượng ăn thực tế bằng cách ghi tỷ lệ phần trăm (%) suất ăn lại quan trọng hơn việc chỉ ghi chung chung là “ăn được”?",
+    "options": [
+      "Vì tỷ lệ % là căn cứ để chỉ định nuôi ăn qua ống ngay trong ngày đầu nhập viện.",
+      "Vì ghi tỷ lệ % suất ăn có thể thay thế cho việc cân người bệnh định kỳ.",
+      "Vì giúp theo dõi xu hướng ăn uống để phát hiện sớm nguy cơ thiếu hụt dinh dưỡng (< 50% trong 3 ngày liên tiếp).",
+      "Vì “ăn được” chỉ áp dụng cho người bệnh tự ăn, không áp dụng cho người cần hỗ trợ."
+    ],
+    "answer": 2,
+    "explain": "Ghi tỷ lệ % suất ăn giúp theo dõi xu hướng ăn uống và phát hiện sớm nguy cơ suy dinh dưỡng (< 50% trong 3 ngày liên tiếp)."
+  },
+  {
+    "id": "550-q44",
+    "text": "Câu 44: Theo định nghĩa của Tổ chức Y tế Thế giới (WHO), sức khỏe là gì?",
+    "options": [
+      "Tình trạng được tiếp cận đầy đủ các dịch vụ khám chữa bệnh và bảo hiểm y tế.",
+      "Trạng thái thoải mái toàn diện về thể chất, tinh thần và xã hội, không chỉ là không có bệnh hay thương tật.",
+      "Tình trạng không có bệnh tật hay thương tật về mặt thể chất của mỗi cá nhân.",
+      "Trạng thái cân bằng giữa thể chất và tinh thần, có đủ khả năng lao động."
+    ],
+    "answer": 1,
+    "explain": "Định nghĩa WHO: sức khỏe là trạng thái thoải mái toàn diện về thể chất, tinh thần và xã hội, không chỉ là không có bệnh hay thương tật."
+  },
+  {
+    "id": "550-q45",
+    "text": "Câu 45: Phát biểu nào sau đây đúng về bản chất của phương pháp “Kích hoạt hành vi” trong điều trị trầm cảm và triệu chứng âm tính?",
+    "options": [
+      "Chờ người bệnh có đủ động lực rồi mới bắt đầu vận động",
+      "Dùng thuốc kích thích tâm thần để tạo động lực trước khi tập",
+      "Hành động đi trước, cảm xúc vui vẻ và động lực sẽ theo sau",
+      "Chỉ tập luyện khi người bệnh tự nguyện xin tham gia"
+    ],
+    "answer": 2,
+    "explain": "Nguyên tắc của Kích hoạt hành vi (Behavioral Activation): hành động trước, cảm xúc tích cực và động lực sẽ đến sau."
+  },
+  {
+    "id": "550-q46",
+    "text": "Câu 46: Bước đầu tiên trong quy trình 5 bước xác định vấn đề sức khỏe cộng đồng là gì?",
+    "options": [
+      "Tìm kiếm và thu thập thông tin.",
+      "Ưu tiên hóa vấn đề.",
+      "Truyền thông và trình bày.",
+      "Phân tích chuyên sâu."
+    ],
+    "answer": 0,
+    "explain": "Bước 1 của quy trình 5 bước xác định vấn đề sức khỏe cộng đồng là tìm kiếm và thu thập thông tin."
+  },
+  {
+    "id": "550-q47",
+    "text": "Câu 47: Loại nội dung tư duy nào sau đây được xếp vào mức độ nguy cơ CAO nhất dẫn đến hành vi tự sát khẩn cấp?",
+    "options": [
+      "Hoang tưởng tội lỗi / bị trừng phạt và ý tưởng tự sát có kế hoạch.",
+      "Hoang tưởng tự cao tin mình có quyền năng và sứ mệnh đặc biệt.",
+      "Hoang tưởng bị chi phối tư duy bởi sóng điện từ bên ngoài.",
+      "Hoang tưởng bị hại và tin rằng hàng xóm gắn camera theo dõi."
+    ],
+    "answer": 0,
+    "explain": "Hoang tưởng tội lỗi/bị trừng phạt đi kèm ý tưởng tự sát có kế hoạch có nguy cơ tự sát khẩn cấp cao nhất."
+  },
+  {
+    "id": "550-q48",
+    "text": "Câu 48: Thang đo CIWA-Ar được áp dụng trong lâm sàng để theo dõi và lượng giá hội chứng nào sau đây?",
+    "options": [
+      "Mức độ đau cấp tính sau phẫu thuật.",
+      "Mức độ sa sút trí tuệ.",
+      "Hội chứng cai rượu.",
+      "Mức độ trầm cảm lâm sàng."
+    ],
+    "answer": 2,
+    "explain": "CIWA-Ar được dùng để theo dõi và lượng giá mức độ nặng của hội chứng cai rượu."
+  },
+  {
+    "id": "550-q49",
+    "text": "Câu 49: Trong 8 thành phần của Khám trạng thái tâm thần (MSE), thành phần nào sau đây chủ yếu thu được bằng cách QUAN SÁT ngay khi người bệnh bước vào phòng khám?",
+    "options": [
+      "Tư duy nội dung và hoang tưởng.",
+      "Khả năng trừu tượng và tính toán số học.",
+      "Dáng vẻ và hành vi.",
+      "Mức độ nội cảm và phán đoán tình huống."
+    ],
+    "answer": 2,
+    "explain": "Dáng vẻ và hành vi là thành phần thu nhận trực tiếp bằng quan sát ngay khi người bệnh bước vào phòng khám."
+  },
+  {
+    "id": "550-q50",
+    "text": "Câu 50: Nhóm thuốc chống loạn thần thế hệ 1 (điển hình) có cơ chế tác dụng dược lý chính nào sau đây?",
+    "options": [
+      "Ức chế tái hấp thu chọn lọc serotonin tại synap",
+      "Kích thích mạnh các thụ thể serotonin trung ương",
+      "Chẹn mạnh thụ thể D2 dopamin",
+      "Chẹn đồng thời thụ thể D2 và 5-HT2A"
+    ],
+    "answer": 2,
+    "explain": "Thuốc chống loạn thần thế hệ 1 (điển hình) tác dụng chính qua cơ chế chẹn mạnh thụ thể D₂ dopamin."
+  }
+]
